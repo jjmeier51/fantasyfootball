@@ -41,7 +41,7 @@ export default async function OpenGraphImage() {
   // A week's wrap-up can swap the card contents for a custom preview (used for league in-jokes);
   // the page itself always shows the real recap.
   const override = wrap?.preview;
-  const cards: Card[] = override
+  const cards: Card[] = override?.cards
     ? override.cards.map((c) => ({ ...c, color: c.color ?? "#34d399" }))
     : ([
         awardCard("Player of the week", "#34d399", recap?.awards.playerOfWeek),
@@ -52,9 +52,11 @@ export default async function OpenGraphImage() {
   const shots = await Promise.all(cards.map((c) => headshot(c.image)));
   const hi = recap?.superlatives.highScore;
   const eyebrow = override?.eyebrow ?? `Weekly Wrap Up · Week ${week} · ${weekly.year}`;
-  const sub = override
+  const sub = override?.sub
     ? override.sub
-    : hi
+    : override?.cards
+      ? undefined
+      : hi
       ? `High score: ${ownerName(hi.ownerKey)} with ${hi.score.toFixed(2)} · ${recap?.games.length ?? 0} games · ${recap?.superlatives.avgScore?.toFixed(1)} per team`
       : undefined;
   const headline = override?.headline ?? wrap?.headline ?? `Week ${week} is in the books.`;

@@ -657,8 +657,8 @@ export interface WrapUp {
   /** Optional override for the link-preview card only; the page itself never reads it. */
   preview?: {
     eyebrow?: string;
-    headline: string;
+    headline?: string;
     sub?: string;
-    cards: { label: string; color?: string; name: string; meta: string; line: string; image?: string }[];
+    cards?: { label: string; color?: string; name: string; meta: string; line: string; image?: string }[];
   };
 }

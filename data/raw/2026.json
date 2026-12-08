@@ -2,7 +2,7 @@
  "year": 2026,
  "leagueId": 477497,
  "source": "espn",
- "fetchedAt": "2026-12-08T12:00:28.806608+00:00",
+ "fetchedAt": "2026-12-08T22:57:33.147120+00:00",
  "settings": {
   "name": "League of Gangstars Season 17",
   "teamCount": 12,
@@ -218,7 +218,7 @@
      "seasonPoints": 92.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 52.12
+     "projectedSeasonPoints": 51.75
     },
     {
      "playerId": 3043078,
@@ -228,7 +228,7 @@
      "seasonPoints": 178.98,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 70.66
+     "projectedSeasonPoints": 70.67
     },
     {
      "playerId": 4882093,
@@ -237,8 +237,8 @@
      "proTeam": "JAX",
      "seasonPoints": 145.3,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "OUT",
-     "projectedSeasonPoints": 72.36
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 72.74
     },
     {
      "playerId": 4612826,
@@ -248,7 +248,7 @@
      "seasonPoints": 80.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 45.69
+     "projectedSeasonPoints": 45.68
     },
     {
      "playerId": 4431459,
@@ -278,7 +278,7 @@
      "seasonPoints": 80.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 37.61
+     "projectedSeasonPoints": 37.15
     },
     {
      "playerId": 4688813,
@@ -288,7 +288,7 @@
      "seasonPoints": 94.2,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 47.08
+     "projectedSeasonPoints": 47.07
     },
     {
      "playerId": 4569559,
@@ -308,7 +308,7 @@
      "seasonPoints": 255.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 97.22
+     "projectedSeasonPoints": 97.11
     },
     {
      "playerId": 3917232,
@@ -328,7 +328,7 @@
      "seasonPoints": 180.52,
      "acquisitionType": "TRADE",
      "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 103.87
+     "projectedSeasonPoints": 104.38
     },
     {
      "playerId": 2976212,
@@ -338,7 +338,7 @@
      "seasonPoints": 113.7,
      "acquisitionType": "TRADE",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 43.19
+     "projectedSeasonPoints": 43.29
     },
     {
      "playerId": -16020,
@@ -368,7 +368,7 @@
      "seasonPoints": 49.3,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 12.63
+     "projectedSeasonPoints": 12.65
     }
    ]
   },
@@ -397,7 +397,7 @@
      "seasonPoints": 245.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 92.27
+     "projectedSeasonPoints": 92.29
     },
     {
      "playerId": 4430878,
@@ -407,7 +407,7 @@
      "seasonPoints": 251.16,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 88.39
+     "projectedSeasonPoints": 81.05
     },
     {
      "playerId": 3918298,
@@ -417,7 +417,7 @@
      "seasonPoints": 291.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 111.85
+     "projectedSeasonPoints": 111.81
     },
     {
      "playerId": 4569618,
@@ -447,7 +447,7 @@
      "seasonPoints": 112.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 41.88
+     "projectedSeasonPoints": 41.87
     },
     {
      "playerId": 4241416,
@@ -457,7 +457,7 @@
      "seasonPoints": 244.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 97.36
+     "projectedSeasonPoints": 96.91
     },
     {
      "playerId": 4429205,
@@ -477,7 +477,7 @@
      "seasonPoints": 308.48,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 135.89
+     "projectedSeasonPoints": 135.87
     },
     {
      "playerId": 15847,
@@ -507,7 +507,7 @@
      "seasonPoints": 56.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 58.47
+     "projectedSeasonPoints": 73.86
     },
     {
      "playerId": -16027,
@@ -517,7 +517,7 @@
      "seasonPoints": 97.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 29.49
+     "projectedSeasonPoints": 29.79
     },
     {
      "playerId": 5081432,
@@ -527,7 +527,7 @@
      "seasonPoints": 80.5,
      "acquisitionType": "ADD",
      "injuryStatus": "OUT",
-     "projectedSeasonPoints": 22.47
+     "projectedSeasonPoints": 22.56
     },
     {
      "playerId": 4241463,
@@ -566,7 +566,7 @@
      "seasonPoints": 188.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 75.11
+     "projectedSeasonPoints": 75.14
     },
     {
      "playerId": 4870808,
@@ -576,7 +576,7 @@
      "seasonPoints": 47.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "INJURY_RESERVE",
-     "projectedSeasonPoints": 44.23
+     "projectedSeasonPoints": 44.21
     },
     {
      "playerId": 4685472,
@@ -586,7 +586,7 @@
      "seasonPoints": 153.2,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 59.57
+     "projectedSeasonPoints": 59.7
     },
     {
      "playerId": 3916387,
@@ -615,7 +615,7 @@
      "proTeam": "SF",
      "seasonPoints": 96.9,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "OUT",
+     "injuryStatus": "QUESTIONABLE",
      "projectedSeasonPoints": 56.13
     },
     {
@@ -626,7 +626,7 @@
      "seasonPoints": 105.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 40.46
+     "projectedSeasonPoints": 38.35
     },
     {
      "playerId": 4567104,
@@ -636,7 +636,7 @@
      "seasonPoints": 121.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 50.8
+     "projectedSeasonPoints": 50.81
     },
     {
      "playerId": 4373626,
@@ -646,7 +646,7 @@
      "seasonPoints": 120.3,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 29.21
+     "projectedSeasonPoints": 29.2
     },
     {
      "playerId": 15818,
@@ -656,7 +656,7 @@
      "seasonPoints": 96.7,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 35.92
+     "projectedSeasonPoints": 35.91
     },
     {
      "playerId": 4036378,
@@ -666,7 +666,7 @@
      "seasonPoints": 276.2,
      "acquisitionType": "TRADE",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 101.38
+     "projectedSeasonPoints": 101.37
     },
     {
      "playerId": 4685512,
@@ -686,7 +686,7 @@
      "seasonPoints": 53.4,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 33.53
+     "projectedSeasonPoints": 33.6
     },
     {
      "playerId": 4837248,
@@ -696,7 +696,7 @@
      "seasonPoints": 58.98,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 95.98
+     "projectedSeasonPoints": 95.97
     },
     {
      "playerId": -16008,
@@ -716,7 +716,7 @@
      "seasonPoints": 82.5,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 31.89
+     "projectedSeasonPoints": 33.78
     }
    ]
   },
@@ -745,7 +745,7 @@
      "seasonPoints": 147.6,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 80.89
+     "projectedSeasonPoints": 80.88
     },
     {
      "playerId": 4432665,
@@ -754,8 +754,8 @@
      "proTeam": "LV",
      "seasonPoints": 124.8,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "OUT",
-     "projectedSeasonPoints": 61.74
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 61.73
     },
     {
      "playerId": 4595348,
@@ -765,7 +765,7 @@
      "seasonPoints": 136.6,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 61.96
+     "projectedSeasonPoints": 62.21
     },
     {
      "playerId": 4685702,
@@ -775,7 +775,7 @@
      "seasonPoints": 112.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 61.34
+     "projectedSeasonPoints": 61.37
     },
     {
      "playerId": 4040715,
@@ -795,7 +795,7 @@
      "seasonPoints": 60.2,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 54.22
+     "projectedSeasonPoints": 54.23
     },
     {
      "playerId": 4362249,
@@ -825,7 +825,7 @@
      "seasonPoints": 173.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 72.64
+     "projectedSeasonPoints": 72.63
     },
     {
      "playerId": 4428850,
@@ -845,7 +845,7 @@
      "seasonPoints": 56.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.39
+     "projectedSeasonPoints": 28.38
     },
     {
      "playerId": 2985659,
@@ -865,7 +865,7 @@
      "seasonPoints": 59.9,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.3
+     "projectedSeasonPoints": 28.36
     },
     {
      "playerId": -16028,
@@ -875,7 +875,7 @@
      "seasonPoints": 69.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 23.7
+     "projectedSeasonPoints": 23.8
     },
     {
      "playerId": 4360698,
@@ -885,7 +885,7 @@
      "seasonPoints": 70.04,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 85.46
+     "projectedSeasonPoints": 85.26
     },
     {
      "playerId": 4686248,
@@ -895,7 +895,7 @@
      "seasonPoints": 35.4,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 12.1
+     "projectedSeasonPoints": 12.12
     }
    ]
   },
@@ -924,7 +924,7 @@
      "seasonPoints": 217.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 89.14
+     "projectedSeasonPoints": 89.2
     },
     {
      "playerId": 4361307,
@@ -934,7 +934,7 @@
      "seasonPoints": 170.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 45.02
+     "projectedSeasonPoints": 45.01
     },
     {
      "playerId": 4428331,
@@ -954,7 +954,7 @@
      "seasonPoints": 87.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "INJURY_RESERVE",
-     "projectedSeasonPoints": 46.15
+     "projectedSeasonPoints": 46.51
     },
     {
      "playerId": 4685278,
@@ -964,7 +964,7 @@
      "seasonPoints": 126.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 49.25
+     "projectedSeasonPoints": 49.26
     },
     {
      "playerId": 4047365,
@@ -994,7 +994,7 @@
      "seasonPoints": 327.12,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 93.4
+     "projectedSeasonPoints": 91.33
     },
     {
      "playerId": -16034,
@@ -1014,7 +1014,7 @@
      "seasonPoints": 163.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 83.78
+     "projectedSeasonPoints": 83.8
     },
     {
      "playerId": 4880281,
@@ -1034,7 +1034,7 @@
      "seasonPoints": 78.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 32.65
+     "projectedSeasonPoints": 33.05
     },
     {
      "playerId": 4249087,
@@ -1074,7 +1074,7 @@
      "seasonPoints": 116.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 49.07
+     "projectedSeasonPoints": 49.17
     }
    ]
   },
@@ -1104,7 +1104,7 @@
      "seasonPoints": 192.6,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 90.13
+     "projectedSeasonPoints": 90.12
     },
     {
      "playerId": 4427366,
@@ -1124,7 +1124,7 @@
      "seasonPoints": 114.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 70.58
+     "projectedSeasonPoints": 70.74
     },
     {
      "playerId": 4596448,
@@ -1134,7 +1134,7 @@
      "seasonPoints": 213.6,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 94.95
+     "projectedSeasonPoints": 94.97
     },
     {
      "playerId": 3040151,
@@ -1144,7 +1144,7 @@
      "seasonPoints": 148.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 58.44
+     "projectedSeasonPoints": 58.43
     },
     {
      "playerId": 4431611,
@@ -1154,7 +1154,7 @@
      "seasonPoints": 201.14,
      "acquisitionType": "DRAFT",
      "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 102.95
+     "projectedSeasonPoints": 102.94
     },
     {
      "playerId": 16737,
@@ -1164,7 +1164,7 @@
      "seasonPoints": 107.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 63.82
+     "projectedSeasonPoints": 63.81
     },
     {
      "playerId": 4832800,
@@ -1174,7 +1174,7 @@
      "seasonPoints": 91.2,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 45.52
+     "projectedSeasonPoints": 45.53
     },
     {
      "playerId": -16016,
@@ -1184,7 +1184,7 @@
      "seasonPoints": 129.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 31.02
+     "projectedSeasonPoints": 30.07
     },
     {
      "playerId": 4702555,
@@ -1194,7 +1194,7 @@
      "seasonPoints": 116.3,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 78.22
+     "projectedSeasonPoints": 78.23
     },
     {
      "playerId": 4429096,
@@ -1204,7 +1204,7 @@
      "seasonPoints": 148.5,
      "acquisitionType": "TRADE",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 82.35
+     "projectedSeasonPoints": 81.87
     },
     {
      "playerId": 4879194,
@@ -1214,7 +1214,7 @@
      "seasonPoints": 59.7,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 24.51
+     "projectedSeasonPoints": 24.55
     },
     {
      "playerId": 3124084,
@@ -1224,7 +1224,7 @@
      "seasonPoints": 100.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 45.18
+     "projectedSeasonPoints": 45.19
     },
     {
      "playerId": 4568490,
@@ -1234,7 +1234,7 @@
      "seasonPoints": 70.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 46.25
+     "projectedSeasonPoints": 46.23
     },
     {
      "playerId": 4430871,
@@ -1273,7 +1273,7 @@
      "seasonPoints": 325.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 119.39
+     "projectedSeasonPoints": 119.42
     },
     {
      "playerId": 4258173,
@@ -1293,7 +1293,7 @@
      "seasonPoints": 215.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 62.69
+     "projectedSeasonPoints": 63.0
     },
     {
      "playerId": 4431299,
@@ -1303,7 +1303,7 @@
      "seasonPoints": 130.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 51.91
+     "projectedSeasonPoints": 51.92
     },
     {
      "playerId": 4426388,
@@ -1323,7 +1323,7 @@
      "seasonPoints": 72.8,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 30.43
+     "projectedSeasonPoints": 30.42
     },
     {
      "playerId": 4038941,
@@ -1333,7 +1333,7 @@
      "seasonPoints": 140.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 66.81
+     "projectedSeasonPoints": 66.78
     },
     {
      "playerId": 4575131,
@@ -1343,7 +1343,7 @@
      "seasonPoints": 83.2,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 51.53
+     "projectedSeasonPoints": 51.9
     },
     {
      "playerId": 4569173,
@@ -1363,7 +1363,7 @@
      "seasonPoints": 91.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 30.97
+     "projectedSeasonPoints": 30.96
     },
     {
      "playerId": 4426338,
@@ -1393,7 +1393,7 @@
      "seasonPoints": 85.6,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.75
+     "projectedSeasonPoints": 28.74
     },
     {
      "playerId": -16019,
@@ -1403,7 +1403,7 @@
      "seasonPoints": 66.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 28.64
+     "projectedSeasonPoints": 28.14
     },
     {
      "playerId": 3912547,
@@ -1413,7 +1413,7 @@
      "seasonPoints": 137.64,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 78.76
+     "projectedSeasonPoints": 72.16
     }
    ]
   },
@@ -1442,7 +1442,7 @@
      "seasonPoints": 212.6,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 84.57
+     "projectedSeasonPoints": 84.59
     },
     {
      "playerId": 4567048,
@@ -1452,7 +1452,7 @@
      "seasonPoints": 200.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 108.03
+     "projectedSeasonPoints": 108.02
     },
     {
      "playerId": 4239993,
@@ -1461,7 +1461,7 @@
      "proTeam": "CIN",
      "seasonPoints": 156.2,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "OUT",
+     "injuryStatus": "QUESTIONABLE",
      "projectedSeasonPoints": 57.91
     },
     {
@@ -1472,7 +1472,7 @@
      "seasonPoints": 190.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 61.18
+     "projectedSeasonPoints": 61.17
     },
     {
      "playerId": 4360310,
@@ -1482,7 +1482,7 @@
      "seasonPoints": 257.68,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 108.9
+     "projectedSeasonPoints": 109.4
     },
     {
      "playerId": 4696981,
@@ -1491,8 +1491,8 @@
      "proTeam": "NYG",
      "seasonPoints": 101.7,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "OUT",
-     "projectedSeasonPoints": 50.48
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 50.54
     },
     {
      "playerId": 4711533,
@@ -1512,7 +1512,7 @@
      "seasonPoints": 291.3,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 118.74
+     "projectedSeasonPoints": 118.73
     },
     {
      "playerId": 4430539,
@@ -1521,8 +1521,8 @@
      "proTeam": "JAX",
      "seasonPoints": 75.9,
      "acquisitionType": "ADD",
-     "injuryStatus": "OUT",
-     "projectedSeasonPoints": 29.89
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 29.94
     },
     {
      "playerId": -16002,
@@ -1532,7 +1532,7 @@
      "seasonPoints": 72.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 32.07
+     "projectedSeasonPoints": 31.77
     },
     {
      "playerId": 17372,
@@ -1542,7 +1542,7 @@
      "seasonPoints": 112.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 47.77
+     "projectedSeasonPoints": 47.78
     },
     {
      "playerId": 4361050,
@@ -1552,7 +1552,7 @@
      "seasonPoints": 151.7,
      "acquisitionType": "TRADE",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 49.46
+     "projectedSeasonPoints": 49.67
     },
     {
      "playerId": 4686422,
@@ -1572,7 +1572,7 @@
      "seasonPoints": 86.5,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 41.99
+     "projectedSeasonPoints": 41.98
     },
     {
      "playerId": -16024,
@@ -1621,7 +1621,7 @@
      "seasonPoints": 113.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 55.69
+     "projectedSeasonPoints": 55.67
     },
     {
      "playerId": 4361370,
@@ -1631,7 +1631,7 @@
      "seasonPoints": 150.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 55.07
+     "projectedSeasonPoints": 55.06
     },
     {
      "playerId": 3915416,
@@ -1641,7 +1641,7 @@
      "seasonPoints": 94.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 51.97
+     "projectedSeasonPoints": 51.96
     },
     {
      "playerId": 4569987,
@@ -1651,7 +1651,7 @@
      "seasonPoints": 154.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 67.37
+     "projectedSeasonPoints": 67.39
     },
     {
      "playerId": 4430027,
@@ -1671,7 +1671,7 @@
      "seasonPoints": 114.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 41.65
+     "projectedSeasonPoints": 38.87
     },
     {
      "playerId": 4608686,
@@ -1701,7 +1701,7 @@
      "seasonPoints": 103.96,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 94.8
+     "projectedSeasonPoints": 95.14
     },
     {
      "playerId": 4373678,
@@ -1711,7 +1711,7 @@
      "seasonPoints": 102.3,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 42.68
+     "projectedSeasonPoints": 42.67
     },
     {
      "playerId": 4832955,
@@ -1721,7 +1721,7 @@
      "seasonPoints": 130.3,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.8
+     "projectedSeasonPoints": 28.79
     },
     {
      "playerId": 4429160,
@@ -1761,7 +1761,7 @@
      "seasonPoints": 118.24,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 83.0
+     "projectedSeasonPoints": 82.98
     }
    ]
   },
@@ -1810,7 +1810,7 @@
      "seasonPoints": 161.8,
      "acquisitionType": "DRAFT",
      "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 51.87
+     "projectedSeasonPoints": 51.78
     },
     {
      "playerId": 4047650,
@@ -1820,7 +1820,7 @@
      "seasonPoints": 95.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 47.42
+     "projectedSeasonPoints": 47.41
     },
     {
      "playerId": 4038815,
@@ -1850,7 +1850,7 @@
      "seasonPoints": 216.46,
      "acquisitionType": "DRAFT",
      "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 78.42
+     "projectedSeasonPoints": 78.64
     },
     {
      "playerId": 4686361,
@@ -1860,7 +1860,7 @@
      "seasonPoints": 128.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 54.51
+     "projectedSeasonPoints": 54.62
     },
     {
      "playerId": 14880,
@@ -1870,7 +1870,7 @@
      "seasonPoints": 276.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 93.76
+     "projectedSeasonPoints": 93.74
     },
     {
      "playerId": 4361411,
@@ -1900,7 +1900,7 @@
      "seasonPoints": 68.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 28.1
+     "projectedSeasonPoints": 27.68
     },
     {
      "playerId": 4597500,
@@ -1920,7 +1920,7 @@
      "seasonPoints": 90.8,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 22.18
+     "projectedSeasonPoints": 25.48
     },
     {
      "playerId": 4360761,
@@ -1969,7 +1969,7 @@
      "seasonPoints": 164.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 68.39
+     "projectedSeasonPoints": 68.4
     },
     {
      "playerId": 4259545,
@@ -1979,7 +1979,7 @@
      "seasonPoints": 181.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 65.27
+     "projectedSeasonPoints": 65.28
     },
     {
      "playerId": 4426354,
@@ -1989,7 +1989,7 @@
      "seasonPoints": 156.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 52.47
+     "projectedSeasonPoints": 48.83
     },
     {
      "playerId": 4432708,
@@ -1999,7 +1999,7 @@
      "seasonPoints": 53.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 37.31
+     "projectedSeasonPoints": 37.3
     },
     {
      "playerId": 3915511,
@@ -2009,7 +2009,7 @@
      "seasonPoints": 341.58,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 128.81
+     "projectedSeasonPoints": 128.79
     },
     {
      "playerId": 4572680,
@@ -2029,7 +2029,7 @@
      "seasonPoints": 99.8,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 43.22
+     "projectedSeasonPoints": 43.29
     },
     {
      "playerId": 4695883,
@@ -2039,7 +2039,7 @@
      "seasonPoints": 104.2,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 45.16
+     "projectedSeasonPoints": 45.24
     },
     {
      "playerId": -16023,
@@ -2049,7 +2049,7 @@
      "seasonPoints": 107.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 37.1
+     "projectedSeasonPoints": 37.7
     },
     {
      "playerId": 4361529,
@@ -2069,7 +2069,7 @@
      "seasonPoints": 101.4,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 44.8
+     "projectedSeasonPoints": 44.79
     },
     {
      "playerId": 3046779,
@@ -2099,7 +2099,7 @@
      "seasonPoints": 109.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 49.5
+     "projectedSeasonPoints": 49.51
     },
     {
      "playerId": 3128429,
@@ -2119,7 +2119,7 @@
      "seasonPoints": 45.3,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 35.06
+     "projectedSeasonPoints": 35.05
     }
    ]
   },
@@ -2148,7 +2148,7 @@
      "seasonPoints": 243.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 71.66
+     "projectedSeasonPoints": 71.1
     },
     {
      "playerId": 4426502,
@@ -2168,7 +2168,7 @@
      "seasonPoints": 67.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 48.68
+     "projectedSeasonPoints": 48.69
     },
     {
      "playerId": 4429615,
@@ -2178,7 +2178,7 @@
      "seasonPoints": 146.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 54.56
+     "projectedSeasonPoints": 54.54
     },
     {
      "playerId": 4432620,
@@ -2187,8 +2187,8 @@
      "proTeam": "JAX",
      "seasonPoints": 134.1,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "OUT",
-     "projectedSeasonPoints": 67.32
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 67.42
     },
     {
      "playerId": 4362238,
@@ -2208,7 +2208,7 @@
      "seasonPoints": 266.72,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 114.41
+     "projectedSeasonPoints": 114.39
     },
     {
      "playerId": 4685247,
@@ -2228,7 +2228,7 @@
      "seasonPoints": 127.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 49.85
+     "projectedSeasonPoints": 49.86
     },
     {
      "playerId": -16007,
@@ -2238,7 +2238,7 @@
      "seasonPoints": 86.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 35.93
+     "projectedSeasonPoints": 35.63
     },
     {
      "playerId": 3121023,
@@ -2247,8 +2247,8 @@
      "proTeam": "PHI",
      "seasonPoints": 64.2,
      "acquisitionType": "ADD",
-     "injuryStatus": "OUT",
-     "projectedSeasonPoints": 28.16
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 28.25
     },
     {
      "playerId": 4362619,
@@ -2258,7 +2258,7 @@
      "seasonPoints": 82.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 24.24
+     "projectedSeasonPoints": 24.38
     },
     {
      "playerId": 4576297,
@@ -2268,7 +2268,7 @@
      "seasonPoints": 74.4,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 32.42
+     "projectedSeasonPoints": 34.63
     },
     {
      "playerId": 4682648,
@@ -2278,7 +2278,7 @@
      "seasonPoints": 80.9,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 44.25
+     "projectedSeasonPoints": 44.42
     },
     {
      "playerId": 5082424,
@@ -2288,7 +2288,7 @@
      "seasonPoints": 106.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 46.94
+     "projectedSeasonPoints": 46.97
     }
    ]
   }

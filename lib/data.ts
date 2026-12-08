@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import leagueJson from "@/data/league.json";
 import ownersJson from "@/data/owners.json";
 import recordsJson from "@/data/records.json";
@@ -155,3 +156,17 @@ export function getPrediction(week: number | string): Prediction | undefined {
 
 export const latestPrediction: Prediction | undefined = weekly.latestWeek != null ? getPrediction(weekly.latestWeek) : undefined;
 export const latestWrapUp: WrapUp | undefined = weekly.latestWeek != null ? getWrapUp(weekly.latestWeek) : undefined;
+
+/** Short hash of everything drawn on the latest wrap-up's preview card, used to version its URL. */
+export function previewCardVersion(): string {
+  const a = latestRecap?.awards;
+  const pick = (x: { name: string; points: number } | null | undefined) => (x ? [x.name, x.points] : null);
+  const payload = JSON.stringify({
+    week: latestRecap?.week,
+    headline: latestWrapUp?.headline,
+    preview: latestWrapUp?.preview ?? null,
+    hi: latestRecap?.superlatives.highScore ?? null,
+    awards: a ? [pick(a.playerOfWeek), pick(a.qbOfWeek), pick(a.differenceMaker), pick(a.dud)] : null,
+  });
+  return createHash("sha1").update(payload).digest("hex").slice(0, 10);
+}

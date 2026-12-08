@@ -4,9 +4,11 @@ import { ImageResponse } from "next/og";
 import { latestRecap, latestWrapUp, meta, ownerName, weekly } from "@/lib/data";
 import type { WeekAward } from "@/lib/types";
 
-export const alt = "Weekly Wrap Up";
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+// Served from a plain route (not the opengraph-image file convention) so the page can link it with
+// a version stamp that changes whenever the card's content does. Link-preview clients such as
+// iMessage cache by image URL, and the file convention's URL only changes when this code does.
+export const dynamic = "force-static";
+const size = { width: 1200, height: 630 };
 
 const DISPLAY_FONT_URL = "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZg.ttf";
 
@@ -30,7 +32,7 @@ async function headshot(src: string | null | undefined): Promise<string | null> 
   }
 }
 
-export default async function OpenGraphImage() {
+export async function GET() {
   const recap = latestRecap;
   const wrap = latestWrapUp;
   const week = recap?.week ?? weekly.latestWeek ?? 1;

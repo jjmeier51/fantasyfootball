@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
-import { latestRecap, latestWrapUp, meta, ownerName, weekly } from "@/lib/data";
+import { latestRecap, latestWrapUp, meta, ownerName, playoffRoundName, weekly } from "@/lib/data";
 import type { WeekAward } from "@/lib/types";
 
 // Served from a plain route (not the opengraph-image file convention) so the page can link it with
@@ -53,7 +53,8 @@ export async function GET() {
       ].filter(Boolean) as Card[]);
   const shots = await Promise.all(cards.map((c) => headshot(c.image)));
   const hi = recap?.superlatives.highScore;
-  const eyebrow = override?.eyebrow ?? `Weekly Wrap Up · Week ${week} · ${weekly.year}`;
+  const round = recap?.isPlayoffWeek ? playoffRoundName(week) : null;
+  const eyebrow = override?.eyebrow ?? (round ? `Playoffs · ${round} · Week ${week}` : `Weekly Wrap Up · Week ${week} · ${weekly.year}`);
   const sub = override?.sub
     ? override.sub
     : override?.cards

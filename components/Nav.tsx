@@ -11,6 +11,7 @@ import FootballLogo from "./FootballLogo";
 const LINKS = [
   { href: "/wrap-up", label: "Weekly Wrap Up" },
   { href: "/standings", label: "Standings" },
+  { href: "/playoffs", label: "Playoffs" },
   { href: "/trophy-room", label: "Trophy Room" },
   { href: "/records", label: "Records" },
   { href: "/owners", label: "Owners" },
@@ -43,7 +44,7 @@ export default function Nav({ leagueName, isSample }: { leagueName: string; isSa
               key={l.href}
               href={l.href}
               className={clsx(
-                "px-2.5 py-2 rounded-md text-[13px] font-medium transition-colors whitespace-nowrap",
+                "px-2 py-2 rounded-md text-[13px] font-medium transition-colors whitespace-nowrap",
                 path.startsWith(l.href) ? "text-gold bg-gold/10" : "text-text-2 hover:text-text hover:bg-white/5",
               )}
             >
@@ -58,7 +59,7 @@ export default function Nav({ leagueName, isSample }: { leagueName: string; isSa
             className="hidden sm:flex items-center gap-2 text-xs text-muted border border-border rounded-md px-2.5 py-1.5 hover:border-gold/50 hover:text-text"
             aria-label="Search"
           >
-            <Search size={14} /> Search <kbd className="ml-1 text-[10px] border border-border rounded px-1">⌘K</kbd>
+            <Search size={14} /> <span className="xl:hidden 2xl:inline">Search</span> <kbd className="ml-1 text-[10px] border border-border rounded px-1 xl:hidden 2xl:inline">⌘K</kbd>
           </button>
           <div className="hidden md:flex items-center"><SoundButton /></div>
           <button

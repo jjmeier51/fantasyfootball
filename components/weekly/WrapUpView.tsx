@@ -2,13 +2,15 @@ import Link from "next/link";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import type { WeekRecap, WrapUp } from "@/lib/types";
 import { fmt, ordinal } from "@/lib/format";
-import { getPrediction, ownerName, recapWeeks, weekly } from "@/lib/data";
+import { getBracket, getPrediction, ownerName, playoffRoundName, recapWeeks, weekly } from "@/lib/data";
 import { PageHero, SectionHeader, StatTile } from "@/components/ui";
 import GameBox from "./GameBox";
 import AwardCard from "./AwardCard";
 import StandingsTable from "./StandingsTable";
 import PredictorTable from "./PredictorTable";
 import WeekPicker from "./WeekPicker";
+import PlayoffBracket from "./PlayoffBracket";
+import PlayoffOdds from "./PlayoffOdds";
 
 export default function WrapUpView({ recap, wrap }: { recap: WeekRecap; wrap?: WrapUp }) {
   const sup = recap.superlatives;
@@ -17,14 +19,40 @@ export default function WrapUpView({ recap, wrap }: { recap: WeekRecap; wrap?: W
   const blow = sup.blowout ? gameById.get(sup.blowout.matchupId) : undefined;
   const close = sup.closest ? gameById.get(sup.closest.matchupId) : undefined;
   const loser = (g: typeof blow) => (g ? (g.winnerKey === g.home.ownerKey ? g.away : g.home) : undefined);
+  // Playoff mode: weeks after the regular season get the bracket, playoff/consolation split and
+  // championship odds in place of standings and the playoff predictor.
+  const isPO = !!recap.isPlayoffWeek;
+  const bracket = getBracket(recap.week);
+  const roundName = isPO ? playoffRoundName(recap.week) : null;
+  const finalRegWeek = recap.week === weekly.regSeasonWeeks && !!bracket;
+  const playoffGames = isPO ? recap.games.filter((g) => !g.isConsolation) : recap.games;
+  const consolationGames = isPO ? recap.games.filter((g) => g.isConsolation) : [];
   return (
     <div>
-      <PageHero eyebrow={`${weekly.year} season · Week ${recap.week}${wrap?.published ? ` · ${wrap.published}` : ""}`} title={wrap?.headline ?? `Week ${recap.week} Wrap Up`} sub={wrap?.dek}>
+      <PageHero
+        eyebrow={isPO ? `${weekly.year} Playoffs · ${roundName ?? "Playoffs"} · Week ${recap.week}${wrap?.published ? ` · ${wrap.published}` : ""}` : `${weekly.year} season · Week ${recap.week}${wrap?.published ? ` · ${wrap.published}` : ""}`}
+        title={wrap?.headline ?? (isPO ? `${roundName ?? "Playoff"} Wrap Up` : `Week ${recap.week} Wrap Up`)}
+        sub={wrap?.dek}
+      >
         <div className="mt-5 flex flex-wrap items-center gap-3">
           <WeekPicker weeks={recapWeeks} current={recap.week} base="/wrap-up" />
-          <Link href="/standings" className="inline-flex items-center gap-1.5 text-sm text-gold hover:underline">Standings &amp; Playoff Predictor <ArrowRight size={14} /></Link>
+          {isPO || finalRegWeek ? (
+            <Link href="/playoffs" className="inline-flex items-center gap-1.5 text-sm text-gold hover:underline">Playoff bracket &amp; odds <ArrowRight size={14} /></Link>
+          ) : (
+            <Link href="/standings" className="inline-flex items-center gap-1.5 text-sm text-gold hover:underline">Standings &amp; Playoff Predictor <ArrowRight size={14} /></Link>
+          )}
         </div>
       </PageHero>
+
+      {finalRegWeek && (
+        <Link href="/playoffs" className="card card-hover p-4 sm:p-5 mb-6 flex flex-wrap items-center justify-between gap-3 border-gold/40">
+          <div>
+            <div className="eyebrow mb-1">The playoffs are set</div>
+            <div className="font-display text-xl">Read the {weekly.year} Playoff Preview: bracket, seeds, matchups and predictions</div>
+          </div>
+          <ArrowRight className="text-gold" />
+        </Link>
+      )}
 
       {wrap && (
         <section className="grid lg:grid-cols-[1.4fr_1fr] gap-6">
@@ -64,9 +92,24 @@ export default function WrapUpView({ recap, wrap }: { recap: WeekRecap; wrap?: W
           <StatTile label="Closest game" value={fmt(sup.closest?.margin, 1)} sub={close ? `${ownerName(close.winnerKey)} over ${loser(close)?.name}` : undefined} />
         </div>
         <div className="space-y-4">
-          {recap.games.map((g, i) => <GameBox key={g.matchupId} game={g} index={i} blurb={wrap?.games[g.matchupId]} />)}
+          {playoffGames.map((g, i) => <GameBox key={g.matchupId} game={g} index={i} blurb={wrap?.games[g.matchupId]} />)}
         </div>
+        {consolationGames.length > 0 && (
+          <div className="mt-8">
+            <SectionHeader eyebrow="For pride" title="Consolation bracket" sub="Teams that missed the playoffs, playing out the string." />
+            <div className="space-y-4">
+              {consolationGames.map((g, i) => <GameBox key={g.matchupId} game={g} index={i + 1} blurb={wrap?.games[g.matchupId]} />)}
+            </div>
+          </div>
+        )}
       </section>
+
+      {isPO && bracket && (
+        <section className="mt-10">
+          <SectionHeader eyebrow="The road to the title" title="Playoff bracket" sub={`Where things stand after Week ${recap.week}.`} action={<Link href="/playoffs" className="text-sm text-gold hover:underline">Playoff page →</Link>} />
+          <div className="card p-3 sm:p-5"><PlayoffBracket bracket={bracket} currentWeek={recap.week} /></div>
+        </section>
+      )}
 
       <section className="mt-10">
         <SectionHeader eyebrow="Hardware" title="Awards of the week" sub="Player of the week is the top non-QB starter. Dud is the starter who fell furthest below projection. Difference maker is the biggest over-projection on a winning team." />
@@ -78,6 +121,18 @@ export default function WrapUpView({ recap, wrap }: { recap: WeekRecap; wrap?: W
         </div>
       </section>
 
+      {isPO && bracket ? (
+        <section className="mt-10 space-y-10">
+          <div className="min-w-0">
+            <SectionHeader eyebrow="Crystal ball" title={bracket.champion ? "Final odds" : "Championship odds"} sub={bracket.champion ? `${bracket.champion.name} won the title.` : "Each remaining team's chance to reach the final and win it, from 20,000 simulated brackets."} />
+            <div className="card p-2 sm:p-4"><PlayoffOdds bracket={bracket} /></div>
+          </div>
+          <div className="min-w-0">
+            <SectionHeader eyebrow="Regular season" title="Final standings" action={<Link href="/standings" className="text-sm text-gold hover:underline">Full standings →</Link>} />
+            <div className="card p-2 sm:p-4"><StandingsTable rows={recap.standings} playoffTeams={weekly.playoffTeamCount} compact /></div>
+          </div>
+        </section>
+      ) : (
       <section className="mt-10 grid lg:grid-cols-2 gap-6">
         <div className="min-w-0">
           <SectionHeader eyebrow={`Through week ${recap.week}`} title="Standings" sub="Ties broken by points for." action={<Link href="/standings" className="text-sm text-gold hover:underline">Full standings →</Link>} />
@@ -90,7 +145,8 @@ export default function WrapUpView({ recap, wrap }: { recap: WeekRecap; wrap?: W
           </div>
         )}
       </section>
-      {prediction && (
+      )}
+      {!isPO && prediction && (
         <p className="text-xs text-muted mt-4">
           {prediction.rows[0] ? `${prediction.rows[0].name} projects to finish ${ordinal(1)} with about ${fmt(prediction.rows[0].projectedWins, 1)} wins. ` : ""}{wrap?.predictorNote}
         </p>

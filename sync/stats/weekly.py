@@ -8,6 +8,7 @@ import random
 from collections import defaultdict
 
 from .common import CONSOLATION_TYPES, PLAYOFF_TYPES
+from .playoffs import build_bracket
 
 INJURED = {"OUT", "INJURY_RESERVE", "IR", "DOUBTFUL", "SUSPENSION"}
 STARTING_SLOTS = ["QB", "RB", "RB", "WR", "WR", "TE", "FLEX", "K", "D/ST"]
@@ -26,10 +27,10 @@ def _starters(entry):
     return [p for p in entry["players"] if p.get("slot") and p["slot"] not in ("BE", "IR")]
 
 
-def build_week_games(season: dict, week: int, names: dict, teams: dict) -> list[dict]:
+def build_week_games(season: dict, week: int, names: dict, teams: dict, include_consolation: bool = False) -> list[dict]:
     games = []
     for m in season["matchups"]:
-        if m["week"] != week or not m["decided"] or m["type"] in CONSOLATION_TYPES:
+        if m["week"] != week or not m["decided"] or (m["type"] in CONSOLATION_TYPES and not include_consolation):
             continue
         sides = {}
         for side in ("home", "away"):
@@ -48,6 +49,7 @@ def build_week_games(season: dict, week: int, names: dict, teams: dict) -> list[
                 "topPlayer": {"name": top["name"], "position": top.get("position", ""), "points": top.get("points") or 0, "playerId": top.get("playerId")} if top else None,
             }
         games.append({"matchupId": m["id"], "week": week, "type": m["type"], "isPlayoff": m["type"] in PLAYOFF_TYPES,
+                      "isConsolation": m["type"] in CONSOLATION_TYPES,
                       "home": sides["home"], "away": sides["away"], "winnerKey": m["winnerKey"],
                       "margin": round(abs(m["home"]["score"] - m["away"]["score"]), 2)})
     games.sort(key=lambda g: -max(g["home"]["score"], g["away"]["score"]))
@@ -244,22 +246,34 @@ def build_predictor(season: dict, careers: dict, names: dict, through_week: int,
 
 
 def build_weekly(season: dict, owners: list[dict], careers: list[dict], prior_predictions: dict, recompute: bool = False,
-                 award_overrides: dict | None = None) -> dict:
+                 award_overrides: dict | None = None, h2h: dict | None = None) -> dict:
     names = {o["key"]: o["name"] for o in owners}
     teams = {t["ownerKey"]: t for t in season["teams"]}
     car = {c["ownerKey"]: c for c in careers}
-    weeks = sorted({m["week"] for m in season["matchups"] if m["decided"] and m["type"] == "NONE"})
+    reg = season["regSeasonWeeks"]
+    weeks = sorted({m["week"] for m in season["matchups"] if m["decided"] and (m["type"] == "NONE" or m["week"] > reg)})
+    reg_done = any(w >= reg for w in weeks)
+    final_standings = build_standings(season, reg, names)
     out_weeks = []
     predictions = dict(prior_predictions or {})
+    brackets = {}
     for w in weeks:
-        games = build_week_games(season, w, names, teams)
-        prior = predictions.get(str(w - 1))
-        # Earlier weeks' predictions are frozen once written so movement week over week
-        # reflects what was actually predicted at the time, not a re-run on today's rosters.
-        if str(w) not in predictions or w == weeks[-1] or recompute:
-            predictions[str(w)] = build_predictor(season, car, names, w, prior)
-        out_weeks.append({"week": w, "games": games, "awards": build_week_awards(games, (award_overrides or {}).get(w) or (award_overrides or {}).get(str(w))), "superlatives": build_superlatives(games),
-                          "standings": build_standings(season, w, names)})
-    return {"year": season["year"], "regSeasonWeeks": season["regSeasonWeeks"], "playoffTeamCount": season.get("playoffTeamCount"),
+        playoff_week = w > reg
+        games = build_week_games(season, w, names, teams, include_consolation=playoff_week)
+        if not playoff_week:
+            prior = predictions.get(str(w - 1))
+            # Earlier weeks' predictions are frozen once written so movement week over week
+            # reflects what was actually predicted at the time, not a re-run on today's rosters.
+            if str(w) not in predictions or w == max(x for x in weeks if x <= reg) or recompute:
+                predictions[str(w)] = build_predictor(season, car, names, w, prior)
+        if w >= reg:
+            # bracket as it stood after this week, so each playoff wrap-up shows its own odds
+            brackets[str(w)] = build_bracket(season, names, teams, final_standings, car, h2h or {}, through_week=w)
+        out_weeks.append({"week": w, "isPlayoffWeek": playoff_week,
+                          "games": games, "awards": build_week_awards(games, (award_overrides or {}).get(w) or (award_overrides or {}).get(str(w))), "superlatives": build_superlatives(games),
+                          "standings": build_standings(season, min(w, reg), names)})
+    return {"year": season["year"], "regSeasonWeeks": reg, "playoffTeamCount": season.get("playoffTeamCount"),
             "weeks": out_weeks, "latestWeek": weeks[-1] if weeks else None,
-            "standings": build_standings(season, None, names), "predictions": predictions}
+            "standings": build_standings(season, reg, names), "predictions": predictions,
+            "playoffs": build_bracket(season, names, teams, final_standings, car, h2h or {}) if reg_done else None,
+            "brackets": brackets}

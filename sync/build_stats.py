@@ -147,7 +147,7 @@ def main(argv=None):
     prior_predictions = stored.get(str(current_season["year"]), {}) if isinstance(stored, dict) else {}
     award_overrides = (adjustments.get("award_overrides") or {}).get(current_season["year"]) or {}
     weekly = build_weekly(current_season, owners, careers, prior_predictions, recompute=args.recompute_predictions,
-                          award_overrides=award_overrides)
+                          award_overrides=award_overrides, h2h=h2h["matrix"])
     stored[str(current_season["year"])] = weekly["predictions"]
     pred_path.write_text(json.dumps(stored, separators=(",", ":")))
     award_rows = [a for wk in weekly["weeks"] for a in wk["awards"].values() if a]

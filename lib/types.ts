@@ -551,6 +551,7 @@ export interface WeekGame {
   week: number;
   type: string;
   isPlayoff: boolean;
+  isConsolation?: boolean;
   home: WeekSide;
   away: WeekSide;
   winnerKey: string | null;
@@ -627,6 +628,7 @@ export interface Prediction {
 
 export interface WeekRecap {
   week: number;
+  isPlayoffWeek?: boolean;
   games: WeekGame[];
   awards: WeekAwards;
   superlatives: WeekSuperlatives;
@@ -641,6 +643,8 @@ export interface Weekly {
   latestWeek: number | null;
   standings: StandingRow[];
   predictions: Record<string, Prediction>;
+  playoffs: Playoffs | null;
+  brackets: Record<string, Playoffs | null>;
 }
 
 /** Hand-written editorial for a week: the NFL wrap, per-game blurbs and award write-ups. */
@@ -661,4 +665,119 @@ export interface WrapUp {
     sub?: string;
     cards?: { label: string; color?: string; name: string; meta: string; line: string; image?: string }[];
   };
+}
+
+/* ---------- Playoffs ---------- */
+
+export interface PlayoffTeam {
+  ownerKey: string;
+  seed: number | null;
+  name: string;
+  teamName: string;
+  logo: string | null;
+  score?: number;
+}
+
+/** A bracket slot whose team isn't known yet. */
+export interface PlayoffPlaceholder {
+  placeholder: string;
+}
+
+export interface BracketGame {
+  round: number;
+  week: number;
+  bye: false;
+  matchupId: string | null;
+  top: PlayoffTeam | PlayoffPlaceholder;
+  bottom: PlayoffTeam | PlayoffPlaceholder;
+  decided: boolean;
+  winnerKey: string | null;
+}
+
+export interface BracketRound {
+  index: number;
+  name: string;
+  week: number;
+  games: BracketGame[];
+  byes: PlayoffTeam[];
+}
+
+export interface SeedProfile {
+  results: string;
+  firstHalf: string;
+  secondHalf: string;
+  last5: string;
+  longestWinStreak: number;
+  streak: string;
+  pfRank: number;
+  ppg: number;
+  vsPlayoffTeams: string;
+  high: { score: number; week: number } | null;
+  low: { score: number; week: number } | null;
+  titles: number[];
+  finals: number[];
+  careerPlayoffRecord: string;
+  playoffApps: number;
+}
+
+export interface PlayoffSeed extends PlayoffTeam {
+  wins: number;
+  losses: number;
+  pointsFor: number;
+  profile: SeedProfile;
+}
+
+export interface PlayoffOddsRow extends PlayoffTeam {
+  projected: number;
+  spread: number;
+  semis?: number;
+  final?: number;
+  title: number;
+}
+
+export interface PlayoffMatchup {
+  week: number;
+  round: string;
+  a: string;
+  b: string;
+  decided: boolean;
+  aProjected: number;
+  bProjected: number;
+  aWinProb: number;
+  h2h: {
+    wins: number;
+    losses: number;
+    playoffWins: number;
+    playoffLosses: number;
+    thisSeason: { week: number; winnerKey: string | null; aScore: number; bScore: number }[];
+  };
+}
+
+export interface Playoffs {
+  year: number;
+  teamCount: number;
+  rounds: BracketRound[];
+  thirdPlace: { week: number; teams: PlayoffTeam[]; decided: boolean; winnerKey: string | null; matchupId: string | null } | null;
+  champion: PlayoffTeam | null;
+  seeds: PlayoffSeed[];
+  odds: PlayoffOddsRow[];
+  matchups: PlayoffMatchup[];
+  throughWeek: number | null;
+  method: string;
+}
+
+/** Hand-written playoff preview: how each seed got in, the first-round matchups, and picks. */
+export interface PlayoffPreview {
+  year: number;
+  headline: string;
+  dek: string;
+  published: string;
+  intro: string[];
+  seeds: Record<string, string>;
+  matchups: Record<string, string>;
+  predictions: { paragraphs: string[]; picks: { label: string; ownerKey: string; text: string }[]; champion: string };
+}
+
+export function isPlayoffTeam(t: PlayoffTeam | PlayoffPlaceholder): t is PlayoffTeam {
+  return (t as PlayoffTeam).ownerKey !== undefined;
 }

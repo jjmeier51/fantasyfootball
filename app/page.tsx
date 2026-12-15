@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, ListOrdered, Newspaper, Trophy as TrophyIcon } from "lucide-react";
-import { completeSeasons, currentSeason, latestWrapUp, meta, ownerLite, ownerName, records, reigningTrophy, seasons, teamFor, weekly } from "@/lib/data";
+import { ArrowRight, GitBranch, ListOrdered, Newspaper, Trophy as TrophyIcon } from "lucide-react";
+import { completeSeasons, currentSeason, latestRecap, latestWrapUp, meta, ownerLite, ownerName, playoffMode, playoffPreview, playoffRoundName, records, reigningTrophy, seasons, teamFor, weekly } from "@/lib/data";
 import { fmt, matchupTypeLabel, ordinal, record } from "@/lib/format";
 import Trophy from "@/components/Trophy";
 import FunFactTicker from "@/components/FunFactTicker";
@@ -53,17 +53,27 @@ export default function HomePage() {
           <p className="mt-4 text-text-2 text-[11.7px] leading-relaxed max-w-xl">
             Every championship, every blowout, every embarrassing week. The complete history of the league since our freshman year of college, pulled straight from ESPN and preserved forever.
           </p>
-          {latestWrapUp && (
+          {playoffPreview && latestRecap?.week === weekly.regSeasonWeeks ? (
+            <Link href="/playoffs" className="mt-5 max-w-xl group">
+              <span className="eyebrow block mb-1">{weekly.year} Playoff Preview</span>
+              <span className="block font-display text-lg sm:text-xl leading-snug text-text group-hover:text-gold transition-colors">{playoffPreview.headline}</span>
+            </Link>
+          ) : latestWrapUp ? (
             <Link href="/wrap-up" className="mt-5 max-w-xl group">
-              <span className="eyebrow block mb-1">Week {latestWrapUp.week} headline</span>
+              <span className="eyebrow block mb-1">{latestRecap?.isPlayoffWeek ? `${playoffRoundName(latestWrapUp.week) ?? "Playoffs"} headline` : `Week ${latestWrapUp.week} headline`}</span>
               <span className="block font-display text-lg sm:text-xl leading-snug text-text group-hover:text-gold transition-colors">{latestWrapUp.headline}</span>
             </Link>
-          )}
+          ) : null}
           {weekly.latestWeek != null && (
             <div className="mt-4 flex flex-wrap gap-3 justify-center">
               <Link href="/wrap-up" className="inline-flex items-center gap-2 rounded-full bg-surface border border-gold/40 text-text font-semibold px-4 py-2 text-sm hover:border-gold hover:text-gold transition-colors">
                 <Newspaper size={15} /> Weekly Wrap Up
               </Link>
+              {playoffMode && (
+                <Link href="/playoffs" className="inline-flex items-center gap-2 rounded-full bg-surface border border-gold/40 text-text font-semibold px-4 py-2 text-sm hover:border-gold hover:text-gold transition-colors">
+                  <GitBranch size={15} /> Playoff Bracket
+                </Link>
+              )}
               <Link href="/standings" className="inline-flex items-center gap-2 rounded-full bg-surface border border-gold/40 text-text font-semibold px-4 py-2 text-sm hover:border-gold hover:text-gold transition-colors">
                 <ListOrdered size={15} /> Standings
               </Link>

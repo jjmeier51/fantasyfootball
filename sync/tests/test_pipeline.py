@@ -316,7 +316,8 @@ def test_weekly_standings_awards_and_predictor_memory(league):
 
     careers = build_careers(seasons, owners)
     first = build_weekly(s20, owners, careers, prior_predictions={})
-    assert first["latestWeek"] == 2 and set(first["predictions"]) == {"1", "2"}
+    # week 3 is the playoff final: it gets a recap, but predictions stop with the regular season
+    assert first["latestWeek"] == 3 and set(first["predictions"]) == {"1", "2"}
     ranks = {r["ownerKey"]: r["rank"] for r in first["predictions"]["2"]["rows"]}
     assert set(ranks.values()) == {1, 2, 3, 4}
     assert all(r["movement"] is None for r in first["predictions"]["1"]["rows"])  # nothing to compare against
@@ -342,3 +343,49 @@ def test_award_override_picks_named_starter(league):
     assert forced["playerOfWeek"]["name"] == "Some Guy" and forced["playerOfWeek"]["points"] == 25.5
     # an unknown name leaves the computed award alone
     assert build_week_awards(games, {"playerOfWeek": "Nobody"})["playerOfWeek"]["name"] == "Bench Guy"
+
+
+def test_playoff_bracket_seeds_results_and_odds(league):
+    from stats.playoffs import bracket_order
+    from stats.weekly import build_weekly
+    assert bracket_order(8) == [1, 8, 4, 5, 2, 7, 3, 6]
+    assert bracket_order(4) == [1, 4, 2, 3]
+    seasons, owners, _ = league
+    s20 = seasons[1]
+    careers = build_careers(seasons, owners)
+    weekly = build_weekly(s20, owners, careers, prior_predictions={})
+    p = weekly["playoffs"]
+    # two-team field: Bob (2-0) and Ann (1-1, more points than 1-1 Dan) meet in a single final
+    assert [s["name"] for s in p["seeds"]] == ["Bob", "Ann"]
+    final = p["rounds"][0]["games"][0]
+    assert final["decided"] and final["winnerKey"] == "bob" and p["champion"]["ownerKey"] == "bob"
+    assert next(o for o in p["odds"] if o["ownerKey"] == "bob")["title"] == 100.0
+    # the week-2 snapshot is the preview: nothing decided yet, odds split between the two
+    pre = weekly["brackets"]["2"]
+    assert pre["champion"] is None and not pre["rounds"][0]["games"][0]["decided"]
+    assert abs(sum(o["title"] for o in pre["odds"]) - 100) < 0.5
+    # playoff week recap includes the final and is flagged as a playoff week
+    wk3 = next(w for w in weekly["weeks"] if w["week"] == 3)
+    assert wk3["isPlayoffWeek"] and wk3["games"][0]["isPlayoff"]
+
+
+def test_six_team_bracket_waits_for_quarterfinal_winners():
+    from stats.playoffs import build_bracket
+    keys = [f"t{i}" for i in range(1, 9)]
+    standings = [{"ownerKey": k, "wins": 9 - i, "losses": i, "pointsFor": 1000 - i, "rank": i + 1} for i, k in enumerate(keys)]
+    matchups = [{"id": f"w{w}-{i}", "week": w, "type": "NONE", "decided": True, "winnerKey": "t1",
+                 "home": {"ownerKey": "t1", "score": 120.0}, "away": {"ownerKey": k, "score": 100.0}}
+                for i, k in enumerate(keys[1:]) for w in (1, 2)]
+    matchups += [{"id": "q1", "week": 3, "type": "WINNERS_BRACKET", "decided": True, "winnerKey": "t5",
+                  "home": {"ownerKey": "t4", "score": 90.0}, "away": {"ownerKey": "t5", "score": 95.0}},
+                 {"id": "q2", "week": 3, "type": "WINNERS_BRACKET", "decided": False, "winnerKey": None,
+                  "home": {"ownerKey": "t3", "score": 0}, "away": {"ownerKey": "t6", "score": 0}}]
+    season = {"year": 2026, "regSeasonWeeks": 2, "playoffTeamCount": 6, "matchups": matchups}
+    b = build_bracket(season, {k: k.upper() for k in keys}, {}, standings, {}, {}, sims=2000)
+    qf, sf, final = b["rounds"]
+    assert [x["ownerKey"] for x in qf["byes"]] == ["t1", "t2"]
+    assert len(qf["games"]) == 2 and len(sf["games"]) == 2 and len(final["games"]) == 1
+    # 1 seed meets the 4/5 winner (decided: t5); 2 seed waits on 3 vs 6
+    assert sf["games"][0]["top"]["ownerKey"] == "t1" and sf["games"][0]["bottom"]["ownerKey"] == "t5"
+    assert sf["games"][1]["top"]["ownerKey"] == "t2" and "Winner of" in sf["games"][1]["bottom"]["placeholder"]
+    assert next(o for o in b["odds"] if o["ownerKey"] == "t4")["title"] == 0.0

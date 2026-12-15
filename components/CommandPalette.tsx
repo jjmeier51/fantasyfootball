@@ -37,6 +37,7 @@ export default function CommandPalette({ owners, years }: { owners: OwnerLite[];
   const pages = [
     { href: "/wrap-up", label: "Weekly Wrap Up", icon: Newspaper },
     { href: "/standings", label: "Standings", icon: ListOrdered },
+    { href: "/playoffs", label: "Playoffs", icon: Trophy },
     { href: "/trophy-room", label: "Trophy Room", icon: Trophy },
     { href: "/records", label: "Records Book", icon: BookOpen },
     { href: "/head-to-head", label: "Head-to-Head", icon: Swords },

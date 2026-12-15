@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { latestPrediction, latestWrapUp, recapWeeks, weekly } from "@/lib/data";
+import { latestPrediction, latestWrapUp, playoffs, recapWeeks, weekly } from "@/lib/data";
 import { fmt } from "@/lib/format";
 import { PageHero, SectionHeader, StatTile } from "@/components/ui";
 import StandingsTable from "@/components/weekly/StandingsTable";
@@ -22,9 +22,14 @@ export default function StandingsPage() {
   const bubble = p?.rows.filter((r) => r.playoffOdds >= 25 && r.playoffOdds < 60).length ?? 0;
   return (
     <div>
-      <PageHero eyebrow={`${weekly.year} season · through week ${weekly.latestWeek ?? 0}`} title="Standings" sub={`Regular-season standings, ${weekly.playoffTeamCount ?? 6} teams make the playoffs. Ties are broken by points for.`}>
-        <div className="mt-5 flex flex-wrap items-center gap-3">
-          <Link href="/wrap-up" className="inline-flex items-center gap-1.5 text-sm text-gold hover:underline">Read the Week {weekly.latestWeek} Wrap Up <ArrowRight size={14} /></Link>
+      <PageHero
+        eyebrow={`${weekly.year} season · ${playoffs ? "final regular-season standings" : `through week ${weekly.latestWeek ?? 0}`}`}
+        title="Standings"
+        sub={`Regular-season standings, ${weekly.playoffTeamCount ?? 6} teams make the playoffs. Ties are broken by points for.`}
+      >
+        <div className="mt-5 flex flex-wrap items-center gap-4">
+          {playoffs && <Link href="/playoffs" className="inline-flex items-center gap-1.5 text-sm text-gold hover:underline">The playoffs are set: bracket &amp; preview <ArrowRight size={14} /></Link>}
+          <Link href="/wrap-up" className="inline-flex items-center gap-1.5 text-sm text-gold hover:underline">Read the latest Wrap Up <ArrowRight size={14} /></Link>
         </div>
       </PageHero>
 

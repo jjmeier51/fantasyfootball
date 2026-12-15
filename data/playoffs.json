@@ -1,0 +1,61 @@
+{
+  "2026": {
+    "preview": {
+      "year": 2026,
+      "headline": "The bracket is set: Chase is a 69 percent favorite, Kevin defends his title from the No. 4 seed, and Mike made it in his first year.",
+      "dek": "Six teams, three weeks. Chase and Ethan get byes, Kevin plays Shane and Nate plays Mike in the quarterfinals, and every first-round game is close to a coin flip.",
+      "published": "2026-12-15",
+      "intro": [
+        "The top of the bracket is two of the biggest turnarounds this league has seen. Chase finished last in 2025 and is the No. 1 seed in 2026 with 1,896.92 points, 242 more than anybody else and the league's single-game record to go with it. Ethan went 3-11 last season and is the No. 2 seed after winning six of his last seven. Both have the week off.",
+        "Below them it's crowded. Four teams finished 8-6 and the last spot came down to points-for: Mike got in over Nick by 12.64 after Caleb left Sam Darnold's 39.36 on his bench in the game that decided it. Kevin, the defending champion, is the No. 4 seed and won last year's title as a No. 6. Shane started 0-4 and won eight of his last ten. Nate led the league at 6-1 and limped in at 9-5 after losing three of his last five, including the final week, which cost him a bye.",
+        "Since the league went to six playoff teams in 2019, a bye team has won it five times in seven years. The two exceptions were Johnny as a No. 4 seed in 2019 and Kevin as a No. 6 last season."
+      ],
+      "seeds": {
+        "chase-warren": "From last place to first. Chase started 3-0, never fell below .500, and outscored the league by a margin that isn't close: 135.5 points a week, 205.94 in the final week for the highest score in league history, and the three highest scores of the season. Josh Allen, Jaxon Smith-Njigba and Chuba Hubbard, Yahoo's pick for best value of the year, carried it, with Christian McCaffrey and rookie Carnell Tate behind them. He went 5-2 against playoff teams. The catch: one title, in 2010, a 4-4 career playoff record, and a loss to 1-6 Johnny in Week 9 that proves anything can happen in one week.",
+        "ethan-miller": "Ethan was 3-4 at the halfway point and has gone 6-1 since, finishing second in points for a team that went 3-11 a year ago. Caleb Williams has been excellent since coming back from his hamstring injury, Ja'Marr Chase and Bucky Irving have been steady, and the Vikings defense has been one of the best in the league. He has two titles (2015, 2018) and six finals appearances, more than anyone in this field except Kevin. The worry: 90.68 in Week 14 against Conor, 41 points under his projection, with DeVonta Smith and Mike Evans both banged up.",
+        "nate-lee-deison": "Nate started 4-0, was 7-2 and in first place after Week 9, and then went 2-3 down the stretch, including a loss to Nick on the final week that dropped him from No. 2 to No. 3 and took away his bye. Kenneth Walker has scored 20 or more in most of his games and James Cook is a weekly floor, but C.J. Stroud and Trevor Lawrence have split the quarterback job and Lawrence is in the concussion protocol. This is Nate's fourth playoff trip in five years, and he is 1-3 in playoff games with no finals appearance.",
+        "kevin-mcgaughey": "The defending champion, who won last year's title as the No. 6 seed, has four rings (2011, 2016, 2020, 2025), a 14-8 career playoff record and seven finals appearances. A fifth title would break his tie with Johnny for the most in league history. This team is less dominant than last year's: 2-4 against playoff teams, a 110-point loss to Chase in Week 14, and Davante Adams on injured reserve since October. Dak Prescott, Bijan Robinson, Tony Pollard and Trey McBride are the core, and Darren Waller is questionable.",
+        "shane": "0-4, then 8-2. Shane's comeback was the story of the second half: four straight wins in Weeks 5 through 8 and a run of seven wins in eight weeks before Chase handed him a 72.32 in Week 13. Joe Burrow is the highest-scoring player on any playoff roster, Jared Goff is the backup, and D'Andre Swift and Ashton Jeanty share the backfield. Tucker Kraft's torn MCL takes away his tight end. Shane reached the final in 2024, but he is 2-7 in his playoff career and has never won one.",
+        "mike-vespa": "Mike joined the league this year and made the playoffs, which half the league can't say. He went 4-2 against playoff teams, the best mark in the field, and got in on the last day by beating Caleb and then winning the points tiebreaker over Nick by 12.64. CeeDee Lamb, Drake London and Zay Flowers give him the deepest receiver room in the bracket. The problem is health: Patrick Mahomes tweaked his hamstring in Week 14, Lamb and Parker Washington are questionable, Dallas Goedert is doubtful and David Montgomery is on injured reserve."
+      },
+      "matchups": {
+        "kevin-mcgaughey|shane": "The model calls it 54–46 for Shane, which is about as close as it gets. They met once this year, in Week 4, and Kevin won a low-scoring one, 91.3 to 88.48. Kevin leads the all-time series 12-10 and won their only playoff meeting. Shane has the hotter team and the better quarterback; Kevin has the playoff record and the habit of winning these. Watch Burrow, who has scored 30-plus four times this year, and whether Kevin can get a tight end on the field with Waller questionable.",
+        "nate-lee-deison|mike-vespa": "Nate is a 56 percent favorite, mostly on volume: he averaged 114.9 points a week to Mike's 107.9. Mike won the only meeting, 119.66 to 95.26 in Week 11, and has the better record against playoff teams. Everything depends on injuries. If Mahomes and Lamb both play, this is a coin flip; if either sits, Nate should be comfortable. Nate has his own quarterback question with Lawrence in the concussion protocol, though Stroud is a capable fallback."
+      },
+      "predictions": {
+        "paragraphs": [
+          "The simulation runs the rest of the bracket 20,000 times using each team's season scoring and recent form. Chase wins it 69 percent of the time. That's not a typo: he averaged 17 points a week more than anyone else, and his semifinal opponent will come from a quarterfinal between teams averaging 108 and 112. Ethan is a clear second at 18 percent. Everyone else is between 2 and 5 percent.",
+          "The first round is where the chaos is. Both quarterfinals are close to coin flips, 54–46 and 56–44, so expect at least one of them to go the other way. If Kevin gets through, he is a dangerous semifinal opponent for Chase, with four titles and last year's run from the No. 6 seed to remember. If Mike gets healthy, he has the receivers to beat anyone for one week."
+        ],
+        "picks": [
+          {
+            "label": "Quarterfinal",
+            "ownerKey": "shane",
+            "text": "Shane over Kevin. Burrow is the best player in the game, and Shane has been the better team since October."
+          },
+          {
+            "label": "Quarterfinal",
+            "ownerKey": "nate-lee-deison",
+            "text": "Nate over Mike, unless Mahomes and Lamb are both fully healthy."
+          },
+          {
+            "label": "Semifinal",
+            "ownerKey": "chase-warren",
+            "text": "Chase over Shane. 135 points a week is a lot to ask anyone to match."
+          },
+          {
+            "label": "Semifinal",
+            "ownerKey": "ethan-miller",
+            "text": "Ethan over Nate, on six wins in seven weeks and a week of rest."
+          },
+          {
+            "label": "Championship",
+            "ownerKey": "chase-warren",
+            "text": "Chase over Ethan for his first title since 2010, sixteen years after his first."
+          }
+        ],
+        "champion": "chase-warren"
+      }
+    }
+  }
+}

@@ -5,7 +5,8 @@ import recordsJson from "@/data/records.json";
 import metaJson from "@/data/meta.json";
 import weeklyJson from "@/data/weekly.json";
 import wrapupsJson from "@/data/wrapups.json";
-import type { League, Matchup, Meta, Owner, OwnerLite, Prediction, Records, Season, WeekRecap, Weekly, WrapUp } from "./types";
+import playoffsJson from "@/data/playoffs.json";
+import type { League, Matchup, Meta, Owner, OwnerLite, PlayoffPreview, Playoffs, Prediction, Records, Season, WeekRecap, Weekly, WrapUp } from "./types";
 
 export const league = leagueJson as unknown as League;
 export const owners = (ownersJson as unknown as { owners: Owner[] }).owners;
@@ -154,7 +155,8 @@ export function getPrediction(week: number | string): Prediction | undefined {
   return weekly.predictions[String(week)];
 }
 
-export const latestPrediction: Prediction | undefined = weekly.latestWeek != null ? getPrediction(weekly.latestWeek) : undefined;
+/** Latest regular-season prediction; the predictor stops once the regular season ends. */
+export const latestPrediction: Prediction | undefined = weekly.latestWeek != null ? getPrediction(Math.min(weekly.latestWeek, weekly.regSeasonWeeks)) : undefined;
 export const latestWrapUp: WrapUp | undefined = weekly.latestWeek != null ? getWrapUp(weekly.latestWeek) : undefined;
 
 /** Short hash of everything drawn on the latest wrap-up's preview card, used to version its URL. */
@@ -168,5 +170,29 @@ export function previewCardVersion(): string {
     hi: latestRecap?.superlatives.highScore ?? null,
     awards: a ? [pick(a.playerOfWeek), pick(a.qbOfWeek), pick(a.differenceMaker), pick(a.dud)] : null,
   });
+  return createHash("sha1").update(payload).digest("hex").slice(0, 10);
+}
+
+/* ---------- playoffs ---------- */
+const playoffWriteups = playoffsJson as unknown as Record<string, { preview?: PlayoffPreview }>;
+
+/** The bracket as it stands now; null until the regular season is over. */
+export const playoffs: Playoffs | null = weekly.playoffs ?? null;
+export const playoffPreview: PlayoffPreview | undefined = playoffWriteups[String(weekly.year)]?.preview;
+/** True once the regular season is complete: wrap-ups and the homepage switch to playoff mode. */
+export const playoffMode = playoffs !== null;
+
+/** Bracket as it stood after a given week (each playoff wrap-up shows its own snapshot). */
+export function getBracket(week: number | string): Playoffs | null {
+  return weekly.brackets?.[String(week)] ?? null;
+}
+
+export function playoffRoundName(week: number): string | null {
+  return playoffs?.rounds.find((r) => r.week === week)?.name ?? null;
+}
+
+/** Short hash of everything drawn on the playoff preview card, used to version its URL. */
+export function playoffCardVersion(): string {
+  const payload = JSON.stringify({ h: playoffPreview?.headline, d: playoffPreview?.dek, o: playoffs?.odds.map((o) => [o.ownerKey, o.title]), r: playoffs?.rounds.map((r) => r.games.map((g) => [g.decided, g.winnerKey])) });
   return createHash("sha1").update(payload).digest("hex").slice(0, 10);
 }

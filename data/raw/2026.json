@@ -2,7 +2,7 @@
  "year": 2026,
  "leagueId": 477497,
  "source": "espn",
- "fetchedAt": "2026-12-16T05:30:04.719085+00:00",
+ "fetchedAt": "2026-12-22T18:39:13.446560+00:00",
  "settings": {
   "name": "League of Gangstars Season 17",
   "teamCount": 12,
@@ -65,8 +65,8 @@
   }
  },
  "status": {
-  "currentWeek": 15,
-  "currentMatchupPeriod": 15,
+  "currentWeek": 16,
+  "currentMatchupPeriod": 16,
   "finalScoringPeriod": 17,
   "isComplete": false,
   "completedWeeks": [
@@ -83,7 +83,8 @@
    11,
    12,
    13,
-   14
+   14,
+   15
   ],
   "weekStarts": {
    "1": 1788999600000,
@@ -216,50 +217,50 @@
      "name": "Saquon Barkley",
      "position": "RB",
      "proTeam": "PHI",
-     "seasonPoints": 98.3,
+     "seasonPoints": 104.9,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 38.47
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 33.56
     },
     {
      "playerId": 3043078,
      "name": "Derrick Henry",
      "position": "RB",
      "proTeam": "BAL",
-     "seasonPoints": 187.58,
+     "seasonPoints": 199.48,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 55.33
+     "projectedSeasonPoints": 40.67
     },
     {
      "playerId": 4882093,
      "name": "Bhayshul Tuten",
      "position": "RB",
      "proTeam": "JAX",
-     "seasonPoints": 159.2,
+     "seasonPoints": 172.6,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 60.97
+     "projectedSeasonPoints": 45.68
     },
     {
      "playerId": 4612826,
      "name": "Ladd McConkey",
      "position": "WR",
      "proTeam": "LAC",
-     "seasonPoints": 95.3,
+     "seasonPoints": 98.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 40.94
+     "projectedSeasonPoints": 30.77
     },
     {
      "playerId": 4431459,
      "name": "Tyler Warren",
      "position": "TE",
      "proTeam": "IND",
-     "seasonPoints": 83.4,
+     "seasonPoints": 91.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.25
+     "projectedSeasonPoints": 21.97
     },
     {
      "playerId": 4710714,
@@ -276,20 +277,20 @@
      "name": "Rams D/ST",
      "position": "D/ST",
      "proTeam": "LAR",
-     "seasonPoints": 80.0,
+     "seasonPoints": 87.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 30.11
+     "projectedSeasonPoints": 24.0
     },
     {
      "playerId": 4688813,
      "name": "Josh Downs",
      "position": "WR",
      "proTeam": "KC",
-     "seasonPoints": 96.9,
+     "seasonPoints": 98.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 32.8
+     "projectedSeasonPoints": 21.87
     },
     {
      "playerId": 4569559,
@@ -299,67 +300,67 @@
      "seasonPoints": 110.8,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 26.76
+     "projectedSeasonPoints": 17.74
     },
     {
      "playerId": 4685720,
      "name": "Bryce Young",
      "position": "QB",
      "proTeam": "CAR",
-     "seasonPoints": 291.18,
+     "seasonPoints": 329.68,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 77.81
+     "projectedSeasonPoints": 61.36
     },
     {
      "playerId": 3917232,
      "name": "Tyler Bass",
      "position": "K",
      "proTeam": "BUF",
-     "seasonPoints": 137.0,
+     "seasonPoints": 146.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 37.88
+     "projectedSeasonPoints": 28.67
     },
     {
      "playerId": 4426348,
      "name": "Jayden Daniels",
      "position": "QB",
      "proTeam": "WSH",
-     "seasonPoints": 197.18,
+     "seasonPoints": 214.96,
      "acquisitionType": "TRADE",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 76.5
+     "projectedSeasonPoints": 53.77
     },
     {
      "playerId": 2976212,
      "name": "Stefon Diggs",
      "position": "WR",
      "proTeam": "WSH",
-     "seasonPoints": 120.5,
+     "seasonPoints": 130.4,
      "acquisitionType": "TRADE",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 32.59
+     "projectedSeasonPoints": 26.61
     },
     {
      "playerId": 4243331,
      "name": "Cade Otton",
      "position": "TE",
      "proTeam": "TB",
-     "seasonPoints": 67.2,
+     "seasonPoints": 71.4,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.57
+     "projectedSeasonPoints": 19.08
     },
     {
      "playerId": -16013,
      "name": "Raiders D/ST",
      "position": "D/ST",
      "proTeam": "LV",
-     "seasonPoints": 54.0,
+     "seasonPoints": 56.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 12.17
+     "projectedSeasonPoints": 9.79
     },
     {
      "playerId": 2576336,
@@ -395,150 +396,150 @@
      "name": "Christian McCaffrey",
      "position": "RB",
      "proTeam": "SF",
-     "seasonPoints": 257.2,
+     "seasonPoints": 281.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 76.47
+     "projectedSeasonPoints": 58.72
     },
     {
      "playerId": 4430878,
      "name": "Jaxon Smith-Njigba",
      "position": "WR",
      "proTeam": "SEA",
-     "seasonPoints": 289.76,
+     "seasonPoints": 304.76,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 69.59
+     "projectedSeasonPoints": 51.57
     },
     {
      "playerId": 3918298,
      "name": "Josh Allen",
      "position": "QB",
      "proTeam": "BUF",
-     "seasonPoints": 335.04,
+     "seasonPoints": 375.58,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 99.88
+     "projectedSeasonPoints": 79.43
     },
     {
      "playerId": 4569618,
      "name": "Garrett Wilson",
      "position": "WR",
      "proTeam": "NYJ",
-     "seasonPoints": 126.2,
+     "seasonPoints": 141.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 40.68
+     "projectedSeasonPoints": 31.88
     },
     {
      "playerId": 4871023,
      "name": "Carnell Tate",
      "position": "WR",
      "proTeam": "TEN",
-     "seasonPoints": 139.1,
+     "seasonPoints": 142.7,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 55.37
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 26.19
     },
     {
      "playerId": 5083076,
      "name": "Harold Fannin Jr.",
      "position": "TE",
      "proTeam": "CLE",
-     "seasonPoints": 126.4,
+     "seasonPoints": 141.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 36.7
+     "projectedSeasonPoints": 27.23
     },
     {
      "playerId": 4241416,
      "name": "Chuba Hubbard",
      "position": "RB",
      "proTeam": "CAR",
-     "seasonPoints": 283.0,
+     "seasonPoints": 307.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 76.6
+     "projectedSeasonPoints": 59.06
     },
     {
      "playerId": 4429205,
      "name": "Jordan Addison",
      "position": "WR",
      "proTeam": "MIN",
-     "seasonPoints": 57.0,
+     "seasonPoints": 77.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 29.41
+     "projectedSeasonPoints": 28.08
     },
     {
      "playerId": 4361741,
      "name": "Brock Purdy",
      "position": "QB",
      "proTeam": "SF",
-     "seasonPoints": 331.96,
+     "seasonPoints": 360.54,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 108.93
+     "projectedSeasonPoints": 81.8
     },
     {
      "playerId": 15847,
      "name": "Travis Kelce",
      "position": "TE",
      "proTeam": "KC",
-     "seasonPoints": 142.7,
+     "seasonPoints": 151.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 38.86
+     "projectedSeasonPoints": 30.43
     },
     {
      "playerId": 2971573,
      "name": "Ka'imi Fairbairn",
      "position": "K",
      "proTeam": "HOU",
-     "seasonPoints": 140.0,
+     "seasonPoints": 146.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 43.8
+     "projectedSeasonPoints": 31.19
     },
     {
      "playerId": 4426385,
      "name": "Zach Charbonnet",
      "position": "RB",
      "proTeam": "SEA",
-     "seasonPoints": 72.8,
+     "seasonPoints": 80.0,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 68.18
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 45.92
     },
     {
      "playerId": -16027,
      "name": "Buccaneers D/ST",
      "position": "D/ST",
      "proTeam": "TB",
-     "seasonPoints": 106.0,
+     "seasonPoints": 111.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 24.01
+     "projectedSeasonPoints": 16.04
     },
     {
      "playerId": 5081432,
      "name": "Antonio Williams",
      "position": "WR",
      "proTeam": "WSH",
-     "seasonPoints": 80.5,
+     "seasonPoints": 93.1,
      "acquisitionType": "ADD",
-     "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 20.76
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 22.29
     },
     {
      "playerId": 4241463,
      "name": "Jerry Jeudy",
      "position": "WR",
      "proTeam": "CLE",
-     "seasonPoints": 63.4,
+     "seasonPoints": 65.3,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 17.02
+     "projectedSeasonPoints": 11.06
     }
    ]
   },
@@ -564,10 +565,10 @@
      "name": "Jonathan Taylor",
      "position": "RB",
      "proTeam": "IND",
-     "seasonPoints": 209.5,
+     "seasonPoints": 216.6,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 61.25
+     "projectedSeasonPoints": 42.1
     },
     {
      "playerId": 4870808,
@@ -577,17 +578,17 @@
      "seasonPoints": 47.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "INJURY_RESERVE",
-     "projectedSeasonPoints": 43.68
+     "projectedSeasonPoints": 26.43
     },
     {
      "playerId": 4685472,
      "name": "Tetairoa McMillan",
      "position": "WR",
      "proTeam": "CAR",
-     "seasonPoints": 168.8,
+     "seasonPoints": 200.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 47.42
+     "projectedSeasonPoints": 36.17
     },
     {
      "playerId": 3916387,
@@ -604,70 +605,70 @@
      "name": "Emeka Egbuka",
      "position": "WR",
      "proTeam": "TB",
-     "seasonPoints": 96.8,
+     "seasonPoints": 99.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 37.75
+     "projectedSeasonPoints": 23.47
     },
     {
      "playerId": 3126486,
      "name": "Deebo Samuel Sr.",
      "position": "WR",
      "proTeam": "SF",
-     "seasonPoints": 108.1,
+     "seasonPoints": 115.6,
      "acquisitionType": "DRAFT",
      "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 48.25
+     "projectedSeasonPoints": 35.15
     },
     {
      "playerId": -16026,
      "name": "Seahawks D/ST",
      "position": "D/ST",
      "proTeam": "SEA",
-     "seasonPoints": 122.0,
+     "seasonPoints": 128.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 32.09
+     "projectedSeasonPoints": 20.58
     },
     {
      "playerId": 4567104,
      "name": "Will Reichard",
      "position": "K",
      "proTeam": "MIN",
-     "seasonPoints": 127.0,
+     "seasonPoints": 134.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 40.33
+     "projectedSeasonPoints": 27.55
     },
     {
      "playerId": 4373626,
      "name": "Tyler Allgeier",
      "position": "RB",
      "proTeam": "ARI",
-     "seasonPoints": 120.3,
+     "seasonPoints": 126.2,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 31.36
+     "projectedSeasonPoints": 23.16
     },
     {
      "playerId": 15818,
      "name": "Keenan Allen",
      "position": "WR",
      "proTeam": "SF",
-     "seasonPoints": 101.1,
+     "seasonPoints": 103.4,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 24.01
+     "projectedSeasonPoints": 16.53
     },
     {
      "playerId": 4036378,
      "name": "Jordan Love",
      "position": "QB",
      "proTeam": "GB",
-     "seasonPoints": 311.48,
+     "seasonPoints": 342.78,
      "acquisitionType": "TRADE",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 90.0
+     "projectedSeasonPoints": 66.57
     },
     {
      "playerId": 4685512,
@@ -684,40 +685,40 @@
      "name": "Chig Okonkwo",
      "position": "TE",
      "proTeam": "WSH",
-     "seasonPoints": 56.1,
+     "seasonPoints": 57.5,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 27.44
+     "projectedSeasonPoints": 17.13
     },
     {
      "playerId": 4837248,
      "name": "Fernando Mendoza",
      "position": "QB",
      "proTeam": "LV",
-     "seasonPoints": 69.32,
+     "seasonPoints": 101.28,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 78.83
+     "projectedSeasonPoints": 64.19
     },
     {
      "playerId": -16008,
      "name": "Lions D/ST",
      "position": "D/ST",
      "proTeam": "DET",
-     "seasonPoints": 71.0,
+     "seasonPoints": 90.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 25.16
+     "projectedSeasonPoints": 17.49
     },
     {
      "playerId": 4887558,
      "name": "Emanuel Wilson",
      "position": "RB",
      "proTeam": "SEA",
-     "seasonPoints": 89.7,
+     "seasonPoints": 99.8,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 26.34
+     "projectedSeasonPoints": 20.6
     }
    ]
   },
@@ -743,30 +744,30 @@
      "name": "Justin Jefferson",
      "position": "WR",
      "proTeam": "MIN",
-     "seasonPoints": 159.4,
+     "seasonPoints": 174.8,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 65.38
+     "projectedSeasonPoints": 48.55
     },
     {
      "playerId": 4432665,
      "name": "Brock Bowers",
      "position": "TE",
      "proTeam": "LV",
-     "seasonPoints": 131.8,
+     "seasonPoints": 147.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 47.95
+     "projectedSeasonPoints": 37.95
     },
     {
      "playerId": 4595348,
      "name": "Malik Nabers",
      "position": "WR",
      "proTeam": "NYG",
-     "seasonPoints": 146.7,
+     "seasonPoints": 165.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 49.15
+     "projectedSeasonPoints": 38.68
     },
     {
      "playerId": 4685702,
@@ -776,7 +777,7 @@
      "seasonPoints": 112.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 50.64
+     "projectedSeasonPoints": 37.62
     },
     {
      "playerId": 4040715,
@@ -793,10 +794,10 @@
      "name": "Travis Etienne Jr.",
      "position": "RB",
      "proTeam": "NO",
-     "seasonPoints": 73.6,
+     "seasonPoints": 86.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 51.17
+     "projectedSeasonPoints": 38.91
     },
     {
      "playerId": 4362249,
@@ -813,20 +814,20 @@
      "name": "Jordan Mason",
      "position": "RB",
      "proTeam": "MIN",
-     "seasonPoints": 71.0,
+     "seasonPoints": 74.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 35.01
+     "projectedSeasonPoints": 23.83
     },
     {
      "playerId": 4701936,
      "name": "Matthew Golden",
      "position": "WR",
      "proTeam": "GB",
-     "seasonPoints": 197.3,
+     "seasonPoints": 203.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 59.09
+     "projectedSeasonPoints": 42.22
     },
     {
      "playerId": 4428850,
@@ -843,40 +844,40 @@
      "name": "Wil Lutz",
      "position": "K",
      "proTeam": "DEN",
-     "seasonPoints": 106.0,
+     "seasonPoints": 115.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 36.27
+     "projectedSeasonPoints": 26.26
     },
     {
      "playerId": 4567156,
      "name": "Treylon Burks",
      "position": "WR",
      "proTeam": "WSH",
-     "seasonPoints": 59.9,
+     "seasonPoints": 71.8,
      "acquisitionType": "ADD",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 11.43
+     "injuryStatus": "DOUBTFUL",
+     "projectedSeasonPoints": 7.54
     },
     {
      "playerId": -16028,
      "name": "Commanders D/ST",
      "position": "D/ST",
      "proTeam": "WSH",
-     "seasonPoints": 72.0,
+     "seasonPoints": 81.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 23.02
+     "projectedSeasonPoints": 16.77
     },
     {
      "playerId": 4360698,
      "name": "Joe Milton III",
      "position": "QB",
      "proTeam": "PHI",
-     "seasonPoints": 72.0,
+     "seasonPoints": 96.8,
      "acquisitionType": "ADD",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 58.35
+     "injuryStatus": "DOUBTFUL",
+     "projectedSeasonPoints": 0
     },
     {
      "playerId": 4686248,
@@ -886,17 +887,17 @@
      "seasonPoints": 37.6,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 9.42
+     "projectedSeasonPoints": 5.35
     },
     {
      "playerId": 4601080,
      "name": "Raheim Sanders",
      "position": "RB",
      "proTeam": "CLE",
-     "seasonPoints": 41.2,
+     "seasonPoints": 52.4,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 4.52
+     "projectedSeasonPoints": 1.53
     }
    ]
   },
@@ -922,30 +923,30 @@
      "name": "Bijan Robinson",
      "position": "RB",
      "proTeam": "ATL",
-     "seasonPoints": 230.6,
+     "seasonPoints": 240.6,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 78.68
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 52.45
     },
     {
      "playerId": 4361307,
      "name": "Trey McBride",
      "position": "TE",
      "proTeam": "ARI",
-     "seasonPoints": 170.4,
+     "seasonPoints": 180.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 47.39
+     "projectedSeasonPoints": 35.53
     },
     {
      "playerId": 4428331,
      "name": "Rashee Rice",
      "position": "WR",
      "proTeam": "KC",
-     "seasonPoints": 86.8,
+     "seasonPoints": 88.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 31.45
+     "projectedSeasonPoints": 22.14
     },
     {
      "playerId": 16800,
@@ -955,127 +956,127 @@
      "seasonPoints": 87.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "INJURY_RESERVE",
-     "projectedSeasonPoints": 20.14
+     "projectedSeasonPoints": 30.23
     },
     {
      "playerId": 4685278,
      "name": "Luther Burden III",
      "position": "WR",
      "proTeam": "CHI",
-     "seasonPoints": 139.2,
+     "seasonPoints": 157.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 40.36
+     "projectedSeasonPoints": 31.53
     },
     {
      "playerId": 4047365,
      "name": "Josh Jacobs",
      "position": "RB",
      "proTeam": "GB",
-     "seasonPoints": 64.1,
+     "seasonPoints": 81.1,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 60.22
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 43.0
     },
     {
      "playerId": 3042519,
      "name": "Aaron Jones Sr.",
      "position": "RB",
      "proTeam": "MIN",
-     "seasonPoints": 134.2,
+     "seasonPoints": 141.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 38.02
+     "projectedSeasonPoints": 29.18
     },
     {
      "playerId": 2577417,
      "name": "Dak Prescott",
      "position": "QB",
      "proTeam": "DAL",
-     "seasonPoints": 327.12,
+     "seasonPoints": 355.16,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 90.81
+     "projectedSeasonPoints": 69.81
     },
     {
      "playerId": 3916148,
      "name": "Tony Pollard",
      "position": "RB",
      "proTeam": "TEN",
-     "seasonPoints": 185.6,
+     "seasonPoints": 202.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 69.13
+     "projectedSeasonPoints": 50.27
     },
     {
      "playerId": 4880281,
      "name": "Jordyn Tyson",
      "position": "WR",
      "proTeam": "NO",
-     "seasonPoints": 38.2,
+     "seasonPoints": 44.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.1
+     "projectedSeasonPoints": 19.35
     },
     {
      "playerId": -16030,
      "name": "Jaguars D/ST",
      "position": "D/ST",
      "proTeam": "JAX",
-     "seasonPoints": 88.0,
+     "seasonPoints": 101.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 27.76
+     "projectedSeasonPoints": 22.26
     },
     {
      "playerId": 4372016,
      "name": "Jaylen Waddle",
      "position": "WR",
      "proTeam": "DEN",
-     "seasonPoints": 98.2,
+     "seasonPoints": 107.1,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.4
+     "projectedSeasonPoints": 24.55
     },
     {
      "playerId": 5081335,
      "name": "Drew Stevens",
      "position": "K",
      "proTeam": "WSH",
-     "seasonPoints": 126.0,
+     "seasonPoints": 128.0,
      "acquisitionType": "ADD",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 40.66
+     "injuryStatus": "INJURY_RESERVE",
+     "projectedSeasonPoints": 18.79
     },
     {
      "playerId": -16003,
      "name": "Bears D/ST",
      "position": "D/ST",
      "proTeam": "CHI",
-     "seasonPoints": 94.0,
+     "seasonPoints": 95.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 19.81
-    },
-    {
-     "playerId": 2576925,
-     "name": "Darren Waller",
-     "position": "TE",
-     "proTeam": "CAR",
-     "seasonPoints": 87.0,
-     "acquisitionType": "ADD",
-     "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 22.59
+     "projectedSeasonPoints": 14.19
     },
     {
      "playerId": 4432762,
      "name": "Shedeur Sanders",
      "position": "QB",
      "proTeam": "CLE",
-     "seasonPoints": 70.32,
+     "seasonPoints": 74.84,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 73.11
+     "projectedSeasonPoints": 52.36
+    },
+    {
+     "playerId": 4600981,
+     "name": "Pat Bryant",
+     "position": "WR",
+     "proTeam": "DEN",
+     "seasonPoints": 113.2,
+     "acquisitionType": "ADD",
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 31.24
     }
    ]
   },
@@ -1102,30 +1103,30 @@
      "name": "Ja'Marr Chase",
      "position": "WR",
      "proTeam": "CIN",
-     "seasonPoints": 204.1,
+     "seasonPoints": 226.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 68.15
+     "projectedSeasonPoints": 50.3
     },
     {
      "playerId": 4427366,
      "name": "Breece Hall",
      "position": "RB",
      "proTeam": "NYJ",
-     "seasonPoints": 87.4,
+     "seasonPoints": 92.8,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 45.51
+     "projectedSeasonPoints": 33.63
     },
     {
      "playerId": 4241478,
      "name": "DeVonta Smith",
      "position": "WR",
      "proTeam": "PHI",
-     "seasonPoints": 114.1,
+     "seasonPoints": 132.0,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 48.74
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 37.28
     },
     {
      "playerId": 4596448,
@@ -1134,118 +1135,128 @@
      "proTeam": "TB",
      "seasonPoints": 221.4,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 75.43
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 34.57
     },
     {
      "playerId": 3040151,
      "name": "George Kittle",
      "position": "TE",
      "proTeam": "SF",
-     "seasonPoints": 157.9,
+     "seasonPoints": 169.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 46.44
+     "projectedSeasonPoints": 33.06
     },
     {
      "playerId": 4431611,
      "name": "Caleb Williams",
      "position": "QB",
      "proTeam": "CHI",
-     "seasonPoints": 222.02,
+     "seasonPoints": 256.06,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 79.82
+     "projectedSeasonPoints": 63.63
     },
     {
      "playerId": 16737,
      "name": "Mike Evans",
      "position": "WR",
      "proTeam": "SF",
-     "seasonPoints": 110.0,
+     "seasonPoints": 123.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 47.95
+     "projectedSeasonPoints": 34.04
     },
     {
      "playerId": -16016,
      "name": "Vikings D/ST",
      "position": "D/ST",
      "proTeam": "MIN",
-     "seasonPoints": 142.0,
+     "seasonPoints": 145.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 24.09
+     "projectedSeasonPoints": 19.42
     },
     {
      "playerId": 4702555,
      "name": "Jonah Coleman",
      "position": "RB",
      "proTeam": "DEN",
-     "seasonPoints": 126.7,
+     "seasonPoints": 142.9,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 62.28
+     "projectedSeasonPoints": 42.3
     },
     {
      "playerId": 4429096,
      "name": "Blake Corum",
      "position": "RB",
      "proTeam": "LAR",
-     "seasonPoints": 160.1,
+     "seasonPoints": 182.5,
      "acquisitionType": "TRADE",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 55.34
+     "projectedSeasonPoints": 49.4
     },
     {
      "playerId": 3124084,
      "name": "Joey Slye",
      "position": "K",
      "proTeam": "TEN",
-     "seasonPoints": 106.0,
+     "seasonPoints": 114.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 34.49
+     "projectedSeasonPoints": 25.34
     },
     {
      "playerId": 4568490,
      "name": "RJ Harvey",
      "position": "RB",
      "proTeam": "DEN",
-     "seasonPoints": 81.6,
+     "seasonPoints": 90.3,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 37.52
+     "projectedSeasonPoints": 30.7
     },
     {
      "playerId": 4430871,
      "name": "Sean Tucker",
      "position": "RB",
      "proTeam": "TB",
-     "seasonPoints": 23.8,
+     "seasonPoints": 45.1,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 12.63
+     "projectedSeasonPoints": 23.19
     },
     {
      "playerId": 4688380,
      "name": "Cam Ward",
      "position": "QB",
      "proTeam": "TEN",
-     "seasonPoints": 243.94,
+     "seasonPoints": 266.7,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 80.65
+     "projectedSeasonPoints": 58.61
     },
     {
      "playerId": 4699354,
      "name": "Harrison Wallace III",
      "position": "WR",
      "proTeam": "ARI",
-     "seasonPoints": 29.9,
+     "seasonPoints": 46.8,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.49
+     "projectedSeasonPoints": 24.87
+    },
+    {
+     "playerId": 5220680,
+     "name": "Ted Hurst III",
+     "position": "WR",
+     "proTeam": "TB",
+     "seasonPoints": 84.1,
+     "acquisitionType": "ADD",
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 25.3
     }
    ]
   },
@@ -1271,110 +1282,110 @@
      "name": "Jahmyr Gibbs",
      "position": "RB",
      "proTeam": "DET",
-     "seasonPoints": 325.4,
+     "seasonPoints": 354.1,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 90.02
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 70.32
     },
     {
      "playerId": 4258173,
      "name": "Nico Collins",
      "position": "WR",
      "proTeam": "HOU",
-     "seasonPoints": 138.8,
+     "seasonPoints": 145.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 43.74
+     "projectedSeasonPoints": 32.83
     },
     {
      "playerId": 4361579,
      "name": "Javonte Williams",
      "position": "RB",
      "proTeam": "DAL",
-     "seasonPoints": 215.3,
+     "seasonPoints": 224.1,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 63.32
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 49.77
     },
     {
      "playerId": 4431299,
      "name": "Rome Odunze",
      "position": "WR",
      "proTeam": "CHI",
-     "seasonPoints": 138.7,
+     "seasonPoints": 151.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 42.79
+     "projectedSeasonPoints": 32.21
     },
     {
      "playerId": 4426388,
      "name": "Jameson Williams",
      "position": "WR",
      "proTeam": "DET",
-     "seasonPoints": 158.4,
+     "seasonPoints": 169.2,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 43.95
+     "projectedSeasonPoints": 32.82
     },
     {
      "playerId": 4360248,
      "name": "Kyle Pitts Sr.",
      "position": "TE",
      "proTeam": "ATL",
-     "seasonPoints": 77.6,
+     "seasonPoints": 92.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 26.23
+     "projectedSeasonPoints": 19.06
     },
     {
      "playerId": 4038941,
      "name": "Justin Herbert",
      "position": "QB",
      "proTeam": "LAC",
-     "seasonPoints": 178.88,
+     "seasonPoints": 205.32,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 63.31
+     "projectedSeasonPoints": 51.24
     },
     {
      "playerId": 4575131,
      "name": "Jacory Croskey-Merritt",
      "position": "RB",
      "proTeam": "WSH",
-     "seasonPoints": 97.1,
+     "seasonPoints": 98.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 43.9
+     "projectedSeasonPoints": 31.5
     },
     {
      "playerId": 4569173,
      "name": "Rhamondre Stevenson",
      "position": "RB",
      "proTeam": "NE",
-     "seasonPoints": 160.8,
+     "seasonPoints": 175.2,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 55.15
+     "projectedSeasonPoints": 42.36
     },
     {
      "playerId": 4385690,
      "name": "Dalton Kincaid",
      "position": "TE",
      "proTeam": "BUF",
-     "seasonPoints": 96.9,
+     "seasonPoints": 98.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 25.45
+     "projectedSeasonPoints": 19.55
     },
     {
      "playerId": 4426338,
      "name": "Bo Nix",
      "position": "QB",
      "proTeam": "DEN",
-     "seasonPoints": 215.34,
+     "seasonPoints": 242.38,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 79.86
+     "projectedSeasonPoints": 63.57
     },
     {
      "playerId": 4362081,
@@ -1384,7 +1395,7 @@
      "seasonPoints": 103.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 33.47
+     "projectedSeasonPoints": 23.75
     },
     {
      "playerId": 3116164,
@@ -1394,27 +1405,27 @@
      "seasonPoints": 90.5,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 21.83
+     "projectedSeasonPoints": 16.29
     },
     {
      "playerId": -16019,
      "name": "Giants D/ST",
      "position": "D/ST",
      "proTeam": "NYG",
-     "seasonPoints": 64.0,
+     "seasonPoints": 77.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 18.98
+     "projectedSeasonPoints": 12.79
     },
     {
      "playerId": 3912547,
      "name": "Sam Darnold",
      "position": "QB",
      "proTeam": "SEA",
-     "seasonPoints": 177.0,
+     "seasonPoints": 197.74,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 66.79
+     "projectedSeasonPoints": 49.17
     }
    ]
   },
@@ -1440,40 +1451,40 @@
      "name": "James Cook III",
      "position": "RB",
      "proTeam": "BUF",
-     "seasonPoints": 237.8,
+     "seasonPoints": 249.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 67.75
+     "projectedSeasonPoints": 49.6
     },
     {
      "playerId": 4567048,
      "name": "Kenneth Walker III",
      "position": "RB",
      "proTeam": "KC",
-     "seasonPoints": 209.9,
+     "seasonPoints": 234.2,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 83.77
+     "projectedSeasonPoints": 63.04
     },
     {
      "playerId": 4239993,
      "name": "Tee Higgins",
      "position": "WR",
      "proTeam": "CIN",
-     "seasonPoints": 162.3,
+     "seasonPoints": 180.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 46.98
+     "projectedSeasonPoints": 33.62
     },
     {
      "playerId": 4248528,
      "name": "Christian Watson",
      "position": "WR",
      "proTeam": "GB",
-     "seasonPoints": 204.2,
+     "seasonPoints": 218.8,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 53.28
+     "projectedSeasonPoints": 40.8
     },
     {
      "playerId": 4360310,
@@ -1483,17 +1494,17 @@
      "seasonPoints": 266.88,
      "acquisitionType": "DRAFT",
      "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 85.65
+     "projectedSeasonPoints": 60.16
     },
     {
      "playerId": 4696981,
      "name": "Cam Skattebo",
      "position": "RB",
      "proTeam": "NYG",
-     "seasonPoints": 107.4,
+     "seasonPoints": 126.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 41.04
+     "projectedSeasonPoints": 32.88
     },
     {
      "playerId": 4711533,
@@ -1502,38 +1513,28 @@
      "proTeam": "MIA",
      "seasonPoints": 116.7,
      "acquisitionType": "ADD",
-     "injuryStatus": "DOUBTFUL",
-     "projectedSeasonPoints": 49.63
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 35.44
     },
     {
      "playerId": 4432577,
      "name": "C.J. Stroud",
      "position": "QB",
      "proTeam": "HOU",
-     "seasonPoints": 306.56,
+     "seasonPoints": 317.46,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 91.06
-    },
-    {
-     "playerId": 4430539,
-     "name": "Brenton Strange",
-     "position": "TE",
-     "proTeam": "JAX",
-     "seasonPoints": 75.9,
-     "acquisitionType": "ADD",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 21.68
+     "projectedSeasonPoints": 68.22
     },
     {
      "playerId": -16002,
      "name": "Bills D/ST",
      "position": "D/ST",
      "proTeam": "BUF",
-     "seasonPoints": 66.0,
+     "seasonPoints": 65.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 23.43
+     "projectedSeasonPoints": 17.2
     },
     {
      "playerId": 17372,
@@ -1542,48 +1543,58 @@
      "proTeam": "PIT",
      "seasonPoints": 123.0,
      "acquisitionType": "ADD",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 39.67
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 28.82
     },
     {
      "playerId": 4361050,
      "name": "Isaiah Likely",
      "position": "TE",
      "proTeam": "NYG",
-     "seasonPoints": 167.8,
+     "seasonPoints": 170.8,
      "acquisitionType": "TRADE",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 44.25
+     "projectedSeasonPoints": 35.58
     },
     {
      "playerId": 4686422,
      "name": "Xavier Hutchinson",
      "position": "WR",
      "proTeam": "HOU",
-     "seasonPoints": 96.0,
+     "seasonPoints": 100.4,
      "acquisitionType": "ADD",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 30.25
-    },
-    {
-     "playerId": 4038441,
-     "name": "Justice Hill",
-     "position": "RB",
-     "proTeam": "BAL",
-     "seasonPoints": 97.9,
-     "acquisitionType": "ADD",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.58
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 24.6
     },
     {
      "playerId": -16005,
      "name": "Browns D/ST",
      "position": "D/ST",
      "proTeam": "CLE",
-     "seasonPoints": 85.0,
+     "seasonPoints": 90.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 27.43
+     "projectedSeasonPoints": 18.38
+    },
+    {
+     "playerId": 4429084,
+     "name": "Anthony Richardson Sr.",
+     "position": "QB",
+     "proTeam": "IND",
+     "seasonPoints": 66.74,
+     "acquisitionType": "ADD",
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 49.16
+    },
+    {
+     "playerId": 4360234,
+     "name": "Evan McPherson",
+     "position": "K",
+     "proTeam": "CIN",
+     "seasonPoints": 133.0,
+     "acquisitionType": "ADD",
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 25.47
     }
    ]
   },
@@ -1609,110 +1620,110 @@
      "name": "Amon-Ra St. Brown",
      "position": "WR",
      "proTeam": "DET",
-     "seasonPoints": 210.5,
+     "seasonPoints": 215.4,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 59.61
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 44.66
     },
     {
      "playerId": 4685382,
      "name": "Omarion Hampton",
      "position": "RB",
      "proTeam": "LAC",
-     "seasonPoints": 125.7,
+     "seasonPoints": 132.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 42.6
+     "projectedSeasonPoints": 34.91
     },
     {
      "playerId": 4361370,
      "name": "Chris Olave",
      "position": "WR",
      "proTeam": "NO",
-     "seasonPoints": 174.5,
+     "seasonPoints": 192.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 51.09
+     "projectedSeasonPoints": 38.14
     },
     {
      "playerId": 3915416,
      "name": "DJ Moore",
      "position": "WR",
      "proTeam": "BUF",
-     "seasonPoints": 111.0,
+     "seasonPoints": 137.3,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 44.56
+     "projectedSeasonPoints": 35.83
     },
     {
      "playerId": 4569987,
      "name": "Jaylen Warren",
      "position": "RB",
      "proTeam": "PIT",
-     "seasonPoints": 162.0,
+     "seasonPoints": 165.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 59.48
+     "projectedSeasonPoints": 36.81
     },
     {
      "playerId": 4430027,
      "name": "Sam LaPorta",
      "position": "TE",
      "proTeam": "DET",
-     "seasonPoints": 105.9,
+     "seasonPoints": 109.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 32.61
+     "projectedSeasonPoints": 23.69
     },
     {
      "playerId": 3953687,
      "name": "Brandon Aubrey",
      "position": "K",
      "proTeam": "DAL",
-     "seasonPoints": 114.0,
+     "seasonPoints": 120.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 38.79
+     "projectedSeasonPoints": 26.35
     },
     {
      "playerId": 4608686,
      "name": "Kyle Monangai",
      "position": "RB",
      "proTeam": "CHI",
-     "seasonPoints": 97.0,
+     "seasonPoints": 109.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 37.03
+     "projectedSeasonPoints": 29.12
     },
     {
      "playerId": -16012,
      "name": "Chiefs D/ST",
      "position": "D/ST",
      "proTeam": "KC",
-     "seasonPoints": 90.0,
+     "seasonPoints": 96.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 31.54
+     "projectedSeasonPoints": 21.33
     },
     {
      "playerId": 4373678,
      "name": "Khalil Shakir",
      "position": "WR",
      "proTeam": "BUF",
-     "seasonPoints": 119.1,
+     "seasonPoints": 141.6,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 38.24
+     "projectedSeasonPoints": 30.63
     },
     {
      "playerId": 4832955,
      "name": "Emmett Johnson",
      "position": "RB",
      "proTeam": "KC",
-     "seasonPoints": 130.7,
+     "seasonPoints": 132.6,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 20.78
+     "projectedSeasonPoints": 14.12
     },
     {
      "playerId": 4429160,
@@ -1729,40 +1740,40 @@
      "name": "49ers D/ST",
      "position": "D/ST",
      "proTeam": "SF",
-     "seasonPoints": 115.0,
+     "seasonPoints": 123.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 33.22
+     "projectedSeasonPoints": 24.06
     },
     {
      "playerId": 3052587,
      "name": "Baker Mayfield",
      "position": "QB",
      "proTeam": "TB",
-     "seasonPoints": 154.48,
+     "seasonPoints": 158.36,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 78.16
-    },
-    {
-     "playerId": 4912274,
-     "name": "Sione Vaki",
-     "position": "RB",
-     "proTeam": "DET",
-     "seasonPoints": 43.3,
-     "acquisitionType": "ADD",
-     "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 9.97
+     "projectedSeasonPoints": 52.88
     },
     {
      "playerId": 3124679,
      "name": "Jason Sanders",
      "position": "K",
      "proTeam": "NYJ",
-     "seasonPoints": 140.0,
+     "seasonPoints": 149.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 50.79
+     "projectedSeasonPoints": 36.7
+    },
+    {
+     "playerId": 4360438,
+     "name": "Brandon Aiyuk",
+     "position": "WR",
+     "proTeam": "None",
+     "seasonPoints": 0,
+     "acquisitionType": "ADD",
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 9.82
     }
    ]
   },
@@ -1808,30 +1819,30 @@
      "name": "Kyren Williams",
      "position": "RB",
      "proTeam": "LAR",
-     "seasonPoints": 165.3,
+     "seasonPoints": 177.7,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 39.37
+     "projectedSeasonPoints": 24.78
     },
     {
      "playerId": 4047650,
      "name": "DK Metcalf",
      "position": "WR",
      "proTeam": "PIT",
-     "seasonPoints": 106.1,
+     "seasonPoints": 115.8,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 40.16
+     "projectedSeasonPoints": 26.86
     },
     {
      "playerId": 4038815,
      "name": "Rico Dowdle",
      "position": "RB",
      "proTeam": "PIT",
-     "seasonPoints": 56.6,
+     "seasonPoints": 61.9,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.51
+     "projectedSeasonPoints": 24.84
     },
     {
      "playerId": 4723086,
@@ -1840,88 +1851,88 @@
      "proTeam": "CHI",
      "seasonPoints": 74.2,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "OUT",
-     "projectedSeasonPoints": 22.98
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 15.24
     },
     {
      "playerId": 12483,
      "name": "Matthew Stafford",
      "position": "QB",
      "proTeam": "LAR",
-     "seasonPoints": 221.5,
+     "seasonPoints": 240.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 53.73
+     "projectedSeasonPoints": 40.73
     },
     {
      "playerId": 4686361,
      "name": "Cam Little",
      "position": "K",
      "proTeam": "JAX",
-     "seasonPoints": 137.0,
+     "seasonPoints": 149.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 42.71
+     "projectedSeasonPoints": 32.71
     },
     {
      "playerId": 14880,
      "name": "Kirk Cousins",
      "position": "QB",
      "proTeam": "MIN",
-     "seasonPoints": 280.54,
+     "seasonPoints": 305.32,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 68.47
+     "projectedSeasonPoints": 52.69
     },
     {
      "playerId": 4361411,
      "name": "Pat Freiermuth",
      "position": "TE",
      "proTeam": "PIT",
-     "seasonPoints": 102.1,
+     "seasonPoints": 109.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 25.44
+     "projectedSeasonPoints": 17.58
     },
     {
      "playerId": 4427095,
      "name": "DeMario Douglas",
      "position": "WR",
      "proTeam": "NE",
-     "seasonPoints": 101.5,
+     "seasonPoints": 105.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 26.4
+     "projectedSeasonPoints": 18.0
     },
     {
      "playerId": -16004,
      "name": "Bengals D/ST",
      "position": "D/ST",
      "proTeam": "CIN",
-     "seasonPoints": 82.0,
+     "seasonPoints": 74.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 24.17
+     "projectedSeasonPoints": 16.34
     },
     {
      "playerId": 4597500,
      "name": "Adonai Mitchell",
      "position": "WR",
      "proTeam": "NYJ",
-     "seasonPoints": 72.5,
+     "seasonPoints": 78.4,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 32.21
+     "projectedSeasonPoints": 20.05
     },
     {
      "playerId": 5083754,
      "name": "Ryan Flournoy",
      "position": "WR",
      "proTeam": "DAL",
-     "seasonPoints": 90.8,
+     "seasonPoints": 96.5,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 25.35
+     "projectedSeasonPoints": 18.07
     },
     {
      "playerId": 4360761,
@@ -1938,10 +1949,10 @@
      "name": "Andrei Iosivas",
      "position": "WR",
      "proTeam": "CIN",
-     "seasonPoints": 15.5,
+     "seasonPoints": 17.2,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 9.68
+     "projectedSeasonPoints": 7.27
     }
    ]
   },
@@ -1967,50 +1978,50 @@
      "name": "Ashton Jeanty",
      "position": "RB",
      "proTeam": "LV",
-     "seasonPoints": 174.9,
+     "seasonPoints": 195.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 57.09
+     "projectedSeasonPoints": 45.22
     },
     {
      "playerId": 4259545,
      "name": "D'Andre Swift",
      "position": "RB",
      "proTeam": "CHI",
-     "seasonPoints": 181.9,
+     "seasonPoints": 196.4,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 52.1
+     "projectedSeasonPoints": 39.59
     },
     {
      "playerId": 4426354,
      "name": "George Pickens",
      "position": "WR",
      "proTeam": "DAL",
-     "seasonPoints": 156.1,
+     "seasonPoints": 167.6,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 48.55
+     "projectedSeasonPoints": 37.26
     },
     {
      "playerId": 4432708,
      "name": "Marvin Harrison Jr.",
      "position": "WR",
      "proTeam": "HOU",
-     "seasonPoints": 59.4,
+     "seasonPoints": 73.2,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 32.98
+     "projectedSeasonPoints": 23.42
     },
     {
      "playerId": 3915511,
      "name": "Joe Burrow",
      "position": "QB",
      "proTeam": "CIN",
-     "seasonPoints": 356.26,
+     "seasonPoints": 376.44,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 98.26
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 69.49
     },
     {
      "playerId": 4572680,
@@ -2019,7 +2030,7 @@
      "proTeam": "GB",
      "seasonPoints": 86.1,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "OUT",
+     "injuryStatus": "INJURY_RESERVE",
      "projectedSeasonPoints": 0
     },
     {
@@ -2030,97 +2041,97 @@
      "seasonPoints": 119.1,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 35.37
+     "projectedSeasonPoints": 25.7
     },
     {
      "playerId": 4695883,
      "name": "Jalen Coker",
      "position": "WR",
      "proTeam": "CAR",
-     "seasonPoints": 117.2,
+     "seasonPoints": 120.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 41.34
+     "projectedSeasonPoints": 29.72
     },
     {
      "playerId": -16023,
      "name": "Steelers D/ST",
      "position": "D/ST",
      "proTeam": "PIT",
-     "seasonPoints": 111.0,
+     "seasonPoints": 121.0,
      "acquisitionType": "DRAFT",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 29.58
-    },
-    {
-     "playerId": 4361529,
-     "name": "Isiah Pacheco",
-     "position": "RB",
-     "proTeam": "DET",
-     "seasonPoints": 8.2,
-     "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 7.71
+     "projectedSeasonPoints": 22.52
     },
     {
      "playerId": 4036133,
      "name": "T.J. Hockenson",
      "position": "TE",
      "proTeam": "MIN",
-     "seasonPoints": 108.7,
+     "seasonPoints": 120.9,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 35.66
+     "projectedSeasonPoints": 27.15
     },
     {
      "playerId": 3046779,
      "name": "Jared Goff",
      "position": "QB",
      "proTeam": "DET",
-     "seasonPoints": 293.12,
+     "seasonPoints": 299.7,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 81.87
+     "projectedSeasonPoints": 60.31
     },
     {
      "playerId": 4870653,
      "name": "KC Concepcion",
      "position": "WR",
      "proTeam": "CLE",
-     "seasonPoints": 117.2,
+     "seasonPoints": 121.8,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 38.23
+     "projectedSeasonPoints": 26.63
     },
     {
      "playerId": 4689936,
      "name": "Jake Bates",
      "position": "K",
      "proTeam": "DET",
-     "seasonPoints": 118.0,
+     "seasonPoints": 129.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 37.1
+     "projectedSeasonPoints": 27.89
     },
     {
      "playerId": 5081397,
      "name": "Dylan Sampson",
      "position": "RB",
      "proTeam": "CLE",
-     "seasonPoints": 58.4,
+     "seasonPoints": 65.6,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 28.2
+     "projectedSeasonPoints": 22.11
     },
     {
      "playerId": 4429059,
      "name": "Woody Marks",
      "position": "RB",
      "proTeam": "HOU",
-     "seasonPoints": 91.1,
+     "seasonPoints": 94.2,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 37.7
+     "projectedSeasonPoints": 27.6
+    },
+    {
+     "playerId": 4372780,
+     "name": "Tommy Tremble",
+     "position": "TE",
+     "proTeam": "CAR",
+     "seasonPoints": 99.7,
+     "acquisitionType": "ADD",
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 17.1
     }
    ]
   },
@@ -2146,10 +2157,10 @@
      "name": "CeeDee Lamb",
      "position": "WR",
      "proTeam": "DAL",
-     "seasonPoints": 243.5,
+     "seasonPoints": 246.6,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 70.67
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 50.12
     },
     {
      "playerId": 4426502,
@@ -2158,8 +2169,8 @@
      "proTeam": "ATL",
      "seasonPoints": 168.7,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 51.77
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 37.58
     },
     {
      "playerId": 4035538,
@@ -2176,70 +2187,70 @@
      "name": "Zay Flowers",
      "position": "WR",
      "proTeam": "BAL",
-     "seasonPoints": 163.1,
+     "seasonPoints": 170.5,
      "acquisitionType": "DRAFT",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 45.97
+     "projectedSeasonPoints": 34.1
     },
     {
      "playerId": 4432620,
      "name": "Parker Washington",
      "position": "WR",
      "proTeam": "JAX",
-     "seasonPoints": 134.1,
+     "seasonPoints": 139.9,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 52.98
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 39.43
     },
     {
      "playerId": 4362238,
      "name": "Chase Brown",
      "position": "RB",
      "proTeam": "CIN",
-     "seasonPoints": 143.1,
+     "seasonPoints": 153.2,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 50.0
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 24.53
     },
     {
      "playerId": 3139477,
      "name": "Patrick Mahomes",
      "position": "QB",
      "proTeam": "KC",
-     "seasonPoints": 284.64,
+     "seasonPoints": 291.1,
      "acquisitionType": "DRAFT",
-     "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 89.03
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 61.43
     },
     {
      "playerId": 4685247,
      "name": "Braelon Allen",
      "position": "RB",
      "proTeam": "NYJ",
-     "seasonPoints": 125.2,
+     "seasonPoints": 144.3,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 37.48
+     "projectedSeasonPoints": 29.9
     },
     {
      "playerId": 4571557,
      "name": "Spencer Shrader",
      "position": "K",
      "proTeam": "IND",
-     "seasonPoints": 134.0,
+     "seasonPoints": 136.0,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 42.57
+     "projectedSeasonPoints": 27.86
     },
     {
      "playerId": -16007,
      "name": "Broncos D/ST",
      "position": "D/ST",
      "proTeam": "DEN",
-     "seasonPoints": 89.0,
+     "seasonPoints": 94.0,
      "acquisitionType": "ADD",
      "injuryStatus": "NORMAL",
-     "projectedSeasonPoints": 31.19
+     "projectedSeasonPoints": 19.92
     },
     {
      "playerId": 3121023,
@@ -2249,57 +2260,57 @@
      "seasonPoints": 64.2,
      "acquisitionType": "ADD",
      "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 22.09
+     "projectedSeasonPoints": 17.23
     },
     {
      "playerId": 4362619,
      "name": "Chris Rodriguez Jr.",
      "position": "RB",
      "proTeam": "JAX",
-     "seasonPoints": 82.0,
+     "seasonPoints": 83.5,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 0
+     "projectedSeasonPoints": 4.44
     },
     {
      "playerId": 4576297,
      "name": "AJ Barner",
      "position": "TE",
      "proTeam": "SEA",
-     "seasonPoints": 75.9,
+     "seasonPoints": 82.4,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 26.65
+     "projectedSeasonPoints": 18.26
     },
     {
      "playerId": 4682648,
      "name": "Malachi Fields",
      "position": "WR",
      "proTeam": "NYG",
-     "seasonPoints": 80.9,
+     "seasonPoints": 81.9,
      "acquisitionType": "ADD",
      "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 31.36
+     "projectedSeasonPoints": 20.5
     },
     {
      "playerId": 4832800,
      "name": "Denzel Boston",
      "position": "WR",
      "proTeam": "CLE",
-     "seasonPoints": 93.4,
+     "seasonPoints": 95.5,
      "acquisitionType": "ADD",
-     "injuryStatus": "QUESTIONABLE",
-     "projectedSeasonPoints": 37.02
+     "injuryStatus": "ACTIVE",
+     "projectedSeasonPoints": 29.37
     },
     {
      "playerId": 4682745,
      "name": "Jaylen Wright",
      "position": "RB",
      "proTeam": "MIA",
-     "seasonPoints": 22.8,
+     "seasonPoints": 26.4,
      "acquisitionType": "ADD",
-     "injuryStatus": "ACTIVE",
-     "projectedSeasonPoints": 15.25
+     "injuryStatus": "QUESTIONABLE",
+     "projectedSeasonPoints": 9.26
     }
    ]
   }
@@ -3149,16 +3160,56 @@
    "week": 15,
    "homeTeamId": 6,
    "awayTeamId": 15,
-   "homeScore": 0,
-   "awayScore": 0,
+   "homeScore": 133.04,
+   "awayScore": 107.78,
    "type": "WINNERS_BRACKET",
    "isPlayoff": true,
-   "winner": "UNDECIDED"
+   "winner": "HOME"
   },
   {
    "week": 15,
    "homeTeamId": 11,
    "awayTeamId": 16,
+   "homeScore": 122.1,
+   "awayScore": 58.06,
+   "type": "WINNERS_BRACKET",
+   "isPlayoff": true,
+   "winner": "HOME"
+  },
+  {
+   "week": 15,
+   "homeTeamId": 13,
+   "awayTeamId": 9,
+   "homeScore": 90.08,
+   "awayScore": 98.24,
+   "type": "LOSERS_CONSOLATION_LADDER",
+   "isPlayoff": true,
+   "winner": "AWAY"
+  },
+  {
+   "week": 15,
+   "homeTeamId": 1,
+   "awayTeamId": 4,
+   "homeScore": 107.6,
+   "awayScore": 115.7,
+   "type": "LOSERS_CONSOLATION_LADDER",
+   "isPlayoff": true,
+   "winner": "AWAY"
+  },
+  {
+   "week": 15,
+   "homeTeamId": 5,
+   "awayTeamId": 14,
+   "homeScore": 122.6,
+   "awayScore": 72.48,
+   "type": "LOSERS_CONSOLATION_LADDER",
+   "isPlayoff": true,
+   "winner": "HOME"
+  },
+  {
+   "week": 16,
+   "homeTeamId": 3,
+   "awayTeamId": 6,
    "homeScore": 0,
    "awayScore": 0,
    "type": "WINNERS_BRACKET",
@@ -3166,18 +3217,28 @@
    "winner": "UNDECIDED"
   },
   {
-   "week": 15,
-   "homeTeamId": 13,
-   "awayTeamId": 9,
+   "week": 16,
+   "homeTeamId": 7,
+   "awayTeamId": 11,
    "homeScore": 0,
    "awayScore": 0,
-   "type": "LOSERS_CONSOLATION_LADDER",
+   "type": "WINNERS_BRACKET",
    "isPlayoff": true,
    "winner": "UNDECIDED"
   },
   {
-   "week": 15,
-   "homeTeamId": 1,
+   "week": 16,
+   "homeTeamId": 15,
+   "awayTeamId": 16,
+   "homeScore": 0,
+   "awayScore": 0,
+   "type": "WINNERS_CONSOLATION_LADDER",
+   "isPlayoff": true,
+   "winner": "UNDECIDED"
+  },
+  {
+   "week": 16,
+   "homeTeamId": 9,
    "awayTeamId": 4,
    "homeScore": 0,
    "awayScore": 0,
@@ -3186,8 +3247,18 @@
    "winner": "UNDECIDED"
   },
   {
-   "week": 15,
-   "homeTeamId": 5,
+   "week": 16,
+   "homeTeamId": 13,
+   "awayTeamId": 5,
+   "homeScore": 0,
+   "awayScore": 0,
+   "type": "LOSERS_CONSOLATION_LADDER",
+   "isPlayoff": true,
+   "winner": "UNDECIDED"
+  },
+  {
+   "week": 16,
+   "homeTeamId": 1,
    "awayTeamId": 14,
    "homeScore": 0,
    "awayScore": 0,
@@ -35386,6 +35457,2147 @@
       "slot": "BE",
       "points": 0,
       "projected": 0,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   }
+  ],
+  "15": [
+   {
+    "teamId": 3,
+    "players": [
+     {
+      "playerId": 3117251,
+      "name": "Christian McCaffrey",
+      "position": "RB",
+      "proTeam": "SF",
+      "slot": "RB",
+      "points": 24.7,
+      "projected": 19.33,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4430878,
+      "name": "Jaxon Smith-Njigba",
+      "position": "WR",
+      "proTeam": "SEA",
+      "slot": "WR",
+      "points": 15.0,
+      "projected": 17.98,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3918298,
+      "name": "Josh Allen",
+      "position": "QB",
+      "proTeam": "BUF",
+      "slot": "QB",
+      "points": 40.54,
+      "projected": 24.56,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4569618,
+      "name": "Garrett Wilson",
+      "position": "WR",
+      "proTeam": "NYJ",
+      "slot": "BE",
+      "points": 15.7,
+      "projected": 11.04,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4871023,
+      "name": "Carnell Tate",
+      "position": "WR",
+      "proTeam": "TEN",
+      "slot": "WR",
+      "points": 3.6,
+      "projected": 13.97,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 5083076,
+      "name": "Harold Fannin Jr.",
+      "position": "TE",
+      "proTeam": "CLE",
+      "slot": "TE",
+      "points": 14.9,
+      "projected": 9.47,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4241416,
+      "name": "Chuba Hubbard",
+      "position": "RB",
+      "proTeam": "CAR",
+      "slot": "RB",
+      "points": 24.5,
+      "projected": 20.57,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4429205,
+      "name": "Jordan Addison",
+      "position": "WR",
+      "proTeam": "MIN",
+      "slot": "BE",
+      "points": 20.1,
+      "projected": 7.44,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4361741,
+      "name": "Brock Purdy",
+      "position": "QB",
+      "proTeam": "SF",
+      "slot": "BE",
+      "points": 28.58,
+      "projected": 27.82,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 15847,
+      "name": "Travis Kelce",
+      "position": "TE",
+      "proTeam": "KC",
+      "slot": "BE",
+      "points": 8.7,
+      "projected": 9.54,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 2971573,
+      "name": "Ka'imi Fairbairn",
+      "position": "K",
+      "proTeam": "HOU",
+      "slot": "K",
+      "points": 6.0,
+      "projected": 10.28,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4426385,
+      "name": "Zach Charbonnet",
+      "position": "RB",
+      "proTeam": "SEA",
+      "slot": "RB/WR",
+      "points": 7.2,
+      "projected": 18.75,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16027,
+      "name": "Buccaneers D/ST",
+      "position": "D/ST",
+      "proTeam": "TB",
+      "slot": "D/ST",
+      "points": 5.0,
+      "projected": 7.77,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 5081432,
+      "name": "Antonio Williams",
+      "position": "WR",
+      "proTeam": "WSH",
+      "slot": "BE",
+      "points": 12.6,
+      "projected": 7.5,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4241463,
+      "name": "Jerry Jeudy",
+      "position": "WR",
+      "proTeam": "CLE",
+      "slot": "BE",
+      "points": 1.9,
+      "projected": 4.38,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 6,
+    "players": [
+     {
+      "playerId": 4430807,
+      "name": "Bijan Robinson",
+      "position": "RB",
+      "proTeam": "ATL",
+      "slot": "RB",
+      "points": 10.0,
+      "projected": 16.97,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4361307,
+      "name": "Trey McBride",
+      "position": "TE",
+      "proTeam": "ARI",
+      "slot": "TE",
+      "points": 10.1,
+      "projected": 12.05,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4428331,
+      "name": "Rashee Rice",
+      "position": "WR",
+      "proTeam": "KC",
+      "slot": "BE",
+      "points": 1.7,
+      "projected": 7.71,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 16800,
+      "name": "Davante Adams",
+      "position": "WR",
+      "proTeam": "LAR",
+      "slot": "IR",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4685278,
+      "name": "Luther Burden III",
+      "position": "WR",
+      "proTeam": "CHI",
+      "slot": "WR",
+      "points": 18.2,
+      "projected": 10.12,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4047365,
+      "name": "Josh Jacobs",
+      "position": "RB",
+      "proTeam": "GB",
+      "slot": "RB/WR",
+      "points": 17.0,
+      "projected": 16.06,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3042519,
+      "name": "Aaron Jones Sr.",
+      "position": "RB",
+      "proTeam": "MIN",
+      "slot": "BE",
+      "points": 7.3,
+      "projected": 9.27,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 2577417,
+      "name": "Dak Prescott",
+      "position": "QB",
+      "proTeam": "DAL",
+      "slot": "QB",
+      "points": 28.04,
+      "projected": 19.65,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3916148,
+      "name": "Tony Pollard",
+      "position": "RB",
+      "proTeam": "TEN",
+      "slot": "RB",
+      "points": 16.8,
+      "projected": 18.46,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4880281,
+      "name": "Jordyn Tyson",
+      "position": "WR",
+      "proTeam": "NO",
+      "slot": "BE",
+      "points": 5.8,
+      "projected": 6.5,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16030,
+      "name": "Jaguars D/ST",
+      "position": "D/ST",
+      "proTeam": "JAX",
+      "slot": "D/ST",
+      "points": 13.0,
+      "projected": 6.44,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4372016,
+      "name": "Jaylen Waddle",
+      "position": "WR",
+      "proTeam": "DEN",
+      "slot": "BE",
+      "points": 8.9,
+      "projected": 7.63,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 5081335,
+      "name": "Drew Stevens",
+      "position": "K",
+      "proTeam": "WSH",
+      "slot": "K",
+      "points": 2.0,
+      "projected": 10.83,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16003,
+      "name": "Bears D/ST",
+      "position": "D/ST",
+      "proTeam": "CHI",
+      "slot": "BE",
+      "points": 1.0,
+      "projected": 4.02,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4432762,
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "proTeam": "CLE",
+      "slot": "BE",
+      "points": 4.52,
+      "projected": 18.86,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4600981,
+      "name": "Pat Bryant",
+      "position": "WR",
+      "proTeam": "DEN",
+      "slot": "WR",
+      "points": 17.9,
+      "projected": 9.69,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 15,
+    "players": [
+     {
+      "playerId": 4890973,
+      "name": "Ashton Jeanty",
+      "position": "RB",
+      "proTeam": "LV",
+      "slot": "RB",
+      "points": 20.5,
+      "projected": 13.16,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4259545,
+      "name": "D'Andre Swift",
+      "position": "RB",
+      "proTeam": "CHI",
+      "slot": "RB",
+      "points": 14.5,
+      "projected": 12.84,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4426354,
+      "name": "George Pickens",
+      "position": "WR",
+      "proTeam": "DAL",
+      "slot": "WR",
+      "points": 11.5,
+      "projected": 11.5,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4432708,
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "proTeam": "HOU",
+      "slot": "BE",
+      "points": 13.8,
+      "projected": 7.69,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3915511,
+      "name": "Joe Burrow",
+      "position": "QB",
+      "proTeam": "CIN",
+      "slot": "QB",
+      "points": 20.18,
+      "projected": 26.17,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4572680,
+      "name": "Tucker Kraft",
+      "position": "TE",
+      "proTeam": "GB",
+      "slot": "IR",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3916433,
+      "name": "Jakobi Meyers",
+      "position": "WR",
+      "proTeam": "JAX",
+      "slot": "BE",
+      "points": 0,
+      "projected": 7.42,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4695883,
+      "name": "Jalen Coker",
+      "position": "WR",
+      "proTeam": "CAR",
+      "slot": "WR",
+      "points": 3.3,
+      "projected": 10.74,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16023,
+      "name": "Steelers D/ST",
+      "position": "D/ST",
+      "proTeam": "PIT",
+      "slot": "D/ST",
+      "points": 10.0,
+      "projected": 7.42,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4036133,
+      "name": "T.J. Hockenson",
+      "position": "TE",
+      "proTeam": "MIN",
+      "slot": "TE",
+      "points": 12.2,
+      "projected": 8.99,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3046779,
+      "name": "Jared Goff",
+      "position": "QB",
+      "proTeam": "DET",
+      "slot": "BE",
+      "points": 6.58,
+      "projected": 17.68,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4870653,
+      "name": "KC Concepcion",
+      "position": "WR",
+      "proTeam": "CLE",
+      "slot": "RB/WR",
+      "points": 4.6,
+      "projected": 10.23,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4689936,
+      "name": "Jake Bates",
+      "position": "K",
+      "proTeam": "DET",
+      "slot": "K",
+      "points": 11.0,
+      "projected": 8.59,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 5081397,
+      "name": "Dylan Sampson",
+      "position": "RB",
+      "proTeam": "CLE",
+      "slot": "BE",
+      "points": 7.2,
+      "projected": 9.78,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4429059,
+      "name": "Woody Marks",
+      "position": "RB",
+      "proTeam": "HOU",
+      "slot": "BE",
+      "points": 3.1,
+      "projected": 8.0,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4372780,
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "proTeam": "CAR",
+      "slot": "BE",
+      "points": 14.0,
+      "projected": 7.27,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 11,
+    "players": [
+     {
+      "playerId": 4379399,
+      "name": "James Cook III",
+      "position": "RB",
+      "proTeam": "BUF",
+      "slot": "RB",
+      "points": 11.5,
+      "projected": 17.12,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4567048,
+      "name": "Kenneth Walker III",
+      "position": "RB",
+      "proTeam": "KC",
+      "slot": "RB",
+      "points": 24.3,
+      "projected": 21.0,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4239993,
+      "name": "Tee Higgins",
+      "position": "WR",
+      "proTeam": "CIN",
+      "slot": "WR",
+      "points": 18.6,
+      "projected": 12.28,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4248528,
+      "name": "Christian Watson",
+      "position": "WR",
+      "proTeam": "GB",
+      "slot": "WR",
+      "points": 14.6,
+      "projected": 13.96,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4360310,
+      "name": "Trevor Lawrence",
+      "position": "QB",
+      "proTeam": "JAX",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4696981,
+      "name": "Cam Skattebo",
+      "position": "RB",
+      "proTeam": "NYG",
+      "slot": "RB/WR",
+      "points": 18.7,
+      "projected": 9.34,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4711533,
+      "name": "Ollie Gordon II",
+      "position": "RB",
+      "proTeam": "MIA",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4432577,
+      "name": "C.J. Stroud",
+      "position": "QB",
+      "proTeam": "HOU",
+      "slot": "BE",
+      "points": 10.9,
+      "projected": 17.93,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16002,
+      "name": "Bills D/ST",
+      "position": "D/ST",
+      "proTeam": "BUF",
+      "slot": "BE",
+      "points": -1.0,
+      "projected": 5.0,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 17372,
+      "name": "Chris Boswell",
+      "position": "K",
+      "proTeam": "PIT",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4361050,
+      "name": "Isaiah Likely",
+      "position": "TE",
+      "proTeam": "NYG",
+      "slot": "TE",
+      "points": 3.0,
+      "projected": 10.05,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4686422,
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "proTeam": "HOU",
+      "slot": "BE",
+      "points": 4.4,
+      "projected": 7.07,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16005,
+      "name": "Browns D/ST",
+      "position": "D/ST",
+      "proTeam": "CLE",
+      "slot": "D/ST",
+      "points": 5.0,
+      "projected": 7.35,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4429084,
+      "name": "Anthony Richardson Sr.",
+      "position": "QB",
+      "proTeam": "IND",
+      "slot": "QB",
+      "points": 16.4,
+      "projected": 22.44,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4360234,
+      "name": "Evan McPherson",
+      "position": "K",
+      "proTeam": "CIN",
+      "slot": "K",
+      "points": 10.0,
+      "projected": 8.77,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 16,
+    "players": [
+     {
+      "playerId": 4241389,
+      "name": "CeeDee Lamb",
+      "position": "WR",
+      "proTeam": "DAL",
+      "slot": "RB/WR",
+      "points": 3.1,
+      "projected": 16.81,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4426502,
+      "name": "Drake London",
+      "position": "WR",
+      "proTeam": "ATL",
+      "slot": "WR",
+      "points": 0,
+      "projected": 12.01,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4035538,
+      "name": "David Montgomery",
+      "position": "RB",
+      "proTeam": "HOU",
+      "slot": "IR",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4429615,
+      "name": "Zay Flowers",
+      "position": "WR",
+      "proTeam": "BAL",
+      "slot": "BE",
+      "points": 7.4,
+      "projected": 11.07,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4432620,
+      "name": "Parker Washington",
+      "position": "WR",
+      "proTeam": "JAX",
+      "slot": "WR",
+      "points": 5.8,
+      "projected": 11.48,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4362238,
+      "name": "Chase Brown",
+      "position": "RB",
+      "proTeam": "CIN",
+      "slot": "RB",
+      "points": 10.1,
+      "projected": 12.94,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3139477,
+      "name": "Patrick Mahomes",
+      "position": "QB",
+      "proTeam": "KC",
+      "slot": "QB",
+      "points": 6.46,
+      "projected": 21.86,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4685247,
+      "name": "Braelon Allen",
+      "position": "RB",
+      "proTeam": "NYJ",
+      "slot": "RB",
+      "points": 19.1,
+      "projected": 10.37,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4571557,
+      "name": "Spencer Shrader",
+      "position": "K",
+      "proTeam": "IND",
+      "slot": "K",
+      "points": 2.0,
+      "projected": 11.54,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16007,
+      "name": "Broncos D/ST",
+      "position": "D/ST",
+      "proTeam": "DEN",
+      "slot": "D/ST",
+      "points": 5.0,
+      "projected": 7.58,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3121023,
+      "name": "Dallas Goedert",
+      "position": "TE",
+      "proTeam": "PHI",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4362619,
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "proTeam": "JAX",
+      "slot": "BE",
+      "points": 1.5,
+      "projected": 0,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4576297,
+      "name": "AJ Barner",
+      "position": "TE",
+      "proTeam": "SEA",
+      "slot": "TE",
+      "points": 6.5,
+      "projected": 7.07,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4682648,
+      "name": "Malachi Fields",
+      "position": "WR",
+      "proTeam": "NYG",
+      "slot": "BE",
+      "points": 1.0,
+      "projected": 7.57,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4832800,
+      "name": "Denzel Boston",
+      "position": "WR",
+      "proTeam": "CLE",
+      "slot": "BE",
+      "points": 2.1,
+      "projected": 9.13,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4682745,
+      "name": "Jaylen Wright",
+      "position": "RB",
+      "proTeam": "MIA",
+      "slot": "BE",
+      "points": 3.6,
+      "projected": 7.39,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 7,
+    "players": [
+     {
+      "playerId": 4362628,
+      "name": "Ja'Marr Chase",
+      "position": "WR",
+      "proTeam": "CIN",
+      "slot": "WR",
+      "points": 22.6,
+      "projected": 17.8,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4427366,
+      "name": "Breece Hall",
+      "position": "RB",
+      "proTeam": "NYJ",
+      "slot": "BE",
+      "points": 5.4,
+      "projected": 12.38,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4241478,
+      "name": "DeVonta Smith",
+      "position": "WR",
+      "proTeam": "PHI",
+      "slot": "BE",
+      "points": 17.9,
+      "projected": 12.02,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4596448,
+      "name": "Bucky Irving",
+      "position": "RB",
+      "proTeam": "TB",
+      "slot": "IR",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3040151,
+      "name": "George Kittle",
+      "position": "TE",
+      "proTeam": "SF",
+      "slot": "TE",
+      "points": 11.8,
+      "projected": 11.87,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4431611,
+      "name": "Caleb Williams",
+      "position": "QB",
+      "proTeam": "CHI",
+      "slot": "BE",
+      "points": 34.04,
+      "projected": 19.59,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 16737,
+      "name": "Mike Evans",
+      "position": "WR",
+      "proTeam": "SF",
+      "slot": "BE",
+      "points": 13.1,
+      "projected": 12.26,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16016,
+      "name": "Vikings D/ST",
+      "position": "D/ST",
+      "proTeam": "MIN",
+      "slot": "D/ST",
+      "points": 3.0,
+      "projected": 4.93,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4702555,
+      "name": "Jonah Coleman",
+      "position": "RB",
+      "proTeam": "DEN",
+      "slot": "RB",
+      "points": 16.2,
+      "projected": 17.51,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4429096,
+      "name": "Blake Corum",
+      "position": "RB",
+      "proTeam": "LAR",
+      "slot": "RB/WR",
+      "points": 22.4,
+      "projected": 18.31,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3124084,
+      "name": "Joey Slye",
+      "position": "K",
+      "proTeam": "TEN",
+      "slot": "K",
+      "points": 8.0,
+      "projected": 8.79,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4568490,
+      "name": "RJ Harvey",
+      "position": "RB",
+      "proTeam": "DEN",
+      "slot": "BE",
+      "points": 8.7,
+      "projected": 10.0,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4430871,
+      "name": "Sean Tucker",
+      "position": "RB",
+      "proTeam": "TB",
+      "slot": "RB",
+      "points": 21.3,
+      "projected": 14.96,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4688380,
+      "name": "Cam Ward",
+      "position": "QB",
+      "proTeam": "TEN",
+      "slot": "QB",
+      "points": 22.76,
+      "projected": 20.77,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4699354,
+      "name": "Harrison Wallace III",
+      "position": "WR",
+      "proTeam": "ARI",
+      "slot": "WR",
+      "points": 16.9,
+      "projected": 7.41,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 5220680,
+      "name": "Ted Hurst III",
+      "position": "WR",
+      "proTeam": "TB",
+      "slot": "BE",
+      "points": 2.4,
+      "projected": 7.91,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 13,
+    "players": [
+     {
+      "playerId": 4374302,
+      "name": "Amon-Ra St. Brown",
+      "position": "WR",
+      "proTeam": "DET",
+      "slot": "WR",
+      "points": 4.9,
+      "projected": 13.94,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4685382,
+      "name": "Omarion Hampton",
+      "position": "RB",
+      "proTeam": "LAC",
+      "slot": "BE",
+      "points": 6.6,
+      "projected": 10.86,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4361370,
+      "name": "Chris Olave",
+      "position": "WR",
+      "proTeam": "NO",
+      "slot": "RB/WR",
+      "points": 17.9,
+      "projected": 11.92,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3915416,
+      "name": "DJ Moore",
+      "position": "WR",
+      "proTeam": "BUF",
+      "slot": "WR",
+      "points": 26.3,
+      "projected": 11.01,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4569987,
+      "name": "Jaylen Warren",
+      "position": "RB",
+      "proTeam": "PIT",
+      "slot": "RB",
+      "points": 3.9,
+      "projected": 14.27,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4430027,
+      "name": "Sam LaPorta",
+      "position": "TE",
+      "proTeam": "DET",
+      "slot": "TE",
+      "points": 3.8,
+      "projected": 7.67,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3953687,
+      "name": "Brandon Aubrey",
+      "position": "K",
+      "proTeam": "DAL",
+      "slot": "BE",
+      "points": 6.0,
+      "projected": 9.03,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4608686,
+      "name": "Kyle Monangai",
+      "position": "RB",
+      "proTeam": "CHI",
+      "slot": "RB",
+      "points": 12.4,
+      "projected": 9.06,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16012,
+      "name": "Chiefs D/ST",
+      "position": "D/ST",
+      "proTeam": "KC",
+      "slot": "BE",
+      "points": 6.0,
+      "projected": 8.34,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4373678,
+      "name": "Khalil Shakir",
+      "position": "WR",
+      "proTeam": "BUF",
+      "slot": "BE",
+      "points": 22.5,
+      "projected": 9.44,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4832955,
+      "name": "Emmett Johnson",
+      "position": "RB",
+      "proTeam": "KC",
+      "slot": "BE",
+      "points": 1.9,
+      "projected": 5.17,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4429160,
+      "name": "De'Von Achane",
+      "position": "RB",
+      "proTeam": "MIA",
+      "slot": "IR",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16025,
+      "name": "49ers D/ST",
+      "position": "D/ST",
+      "proTeam": "SF",
+      "slot": "D/ST",
+      "points": 8.0,
+      "projected": 8.85,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3052587,
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "proTeam": "TB",
+      "slot": "QB",
+      "points": 3.88,
+      "projected": 21.71,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3124679,
+      "name": "Jason Sanders",
+      "position": "K",
+      "proTeam": "NYJ",
+      "slot": "K",
+      "points": 9.0,
+      "projected": 13.2,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4360438,
+      "name": "Brandon Aiyuk",
+      "position": "WR",
+      "proTeam": "None",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 9,
+    "players": [
+     {
+      "playerId": 4429795,
+      "name": "Jahmyr Gibbs",
+      "position": "RB",
+      "proTeam": "DET",
+      "slot": "RB",
+      "points": 28.7,
+      "projected": 20.66,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4258173,
+      "name": "Nico Collins",
+      "position": "WR",
+      "proTeam": "HOU",
+      "slot": "WR",
+      "points": 6.2,
+      "projected": 10.18,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4361579,
+      "name": "Javonte Williams",
+      "position": "RB",
+      "proTeam": "DAL",
+      "slot": "BE",
+      "points": 8.8,
+      "projected": 14.13,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4431299,
+      "name": "Rome Odunze",
+      "position": "WR",
+      "proTeam": "CHI",
+      "slot": "WR",
+      "points": 12.7,
+      "projected": 10.81,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4426388,
+      "name": "Jameson Williams",
+      "position": "WR",
+      "proTeam": "DET",
+      "slot": "BE",
+      "points": 10.8,
+      "projected": 10.22,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4360248,
+      "name": "Kyle Pitts Sr.",
+      "position": "TE",
+      "proTeam": "ATL",
+      "slot": "BE",
+      "points": 14.7,
+      "projected": 6.06,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4038941,
+      "name": "Justin Herbert",
+      "position": "QB",
+      "proTeam": "LAC",
+      "slot": "BE",
+      "points": 26.44,
+      "projected": 16.13,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4575131,
+      "name": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "proTeam": "WSH",
+      "slot": "RB/WR",
+      "points": 1.4,
+      "projected": 12.95,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4569173,
+      "name": "Rhamondre Stevenson",
+      "position": "RB",
+      "proTeam": "NE",
+      "slot": "RB",
+      "points": 14.4,
+      "projected": 11.68,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4385690,
+      "name": "Dalton Kincaid",
+      "position": "TE",
+      "proTeam": "BUF",
+      "slot": "TE",
+      "points": 1.1,
+      "projected": 6.28,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4426338,
+      "name": "Bo Nix",
+      "position": "QB",
+      "proTeam": "DEN",
+      "slot": "BE",
+      "points": 27.04,
+      "projected": 22.62,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4362081,
+      "name": "Cameron Dicker",
+      "position": "K",
+      "proTeam": "LAC",
+      "slot": "K",
+      "points": 0,
+      "projected": 8.55,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3116164,
+      "name": "Mike Gesicki",
+      "position": "TE",
+      "proTeam": "CIN",
+      "slot": "BE",
+      "points": 0,
+      "projected": 5.66,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16019,
+      "name": "Giants D/ST",
+      "position": "D/ST",
+      "proTeam": "NYG",
+      "slot": "D/ST",
+      "points": 13.0,
+      "projected": 5.7,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3912547,
+      "name": "Sam Darnold",
+      "position": "QB",
+      "proTeam": "SEA",
+      "slot": "QB",
+      "points": 20.74,
+      "projected": 18.65,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 1,
+    "players": [
+     {
+      "playerId": 3929630,
+      "name": "Saquon Barkley",
+      "position": "RB",
+      "proTeam": "PHI",
+      "slot": "RB",
+      "points": 6.6,
+      "projected": 7.92,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3043078,
+      "name": "Derrick Henry",
+      "position": "RB",
+      "proTeam": "BAL",
+      "slot": "RB",
+      "points": 11.9,
+      "projected": 12.26,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4882093,
+      "name": "Bhayshul Tuten",
+      "position": "RB",
+      "proTeam": "JAX",
+      "slot": "RB/WR",
+      "points": 13.4,
+      "projected": 13.63,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4612826,
+      "name": "Ladd McConkey",
+      "position": "WR",
+      "proTeam": "LAC",
+      "slot": "WR",
+      "points": 2.8,
+      "projected": 10.24,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4431459,
+      "name": "Tyler Warren",
+      "position": "TE",
+      "proTeam": "IND",
+      "slot": "TE",
+      "points": 8.5,
+      "projected": 8.16,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4710714,
+      "name": "De'Zhaun Stribling",
+      "position": "WR",
+      "proTeam": "SF",
+      "slot": "IR",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16014,
+      "name": "Rams D/ST",
+      "position": "D/ST",
+      "proTeam": "LAR",
+      "slot": "D/ST",
+      "points": 7.0,
+      "projected": 5.38,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4688813,
+      "name": "Josh Downs",
+      "position": "WR",
+      "proTeam": "KC",
+      "slot": "BE",
+      "points": 1.1,
+      "projected": 8.06,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4569559,
+      "name": "Devaughn Vele",
+      "position": "WR",
+      "proTeam": "NO",
+      "slot": "BE",
+      "points": 0,
+      "projected": 6.24,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4685720,
+      "name": "Bryce Young",
+      "position": "QB",
+      "proTeam": "CAR",
+      "slot": "QB",
+      "points": 38.5,
+      "projected": 20.43,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3917232,
+      "name": "Tyler Bass",
+      "position": "K",
+      "proTeam": "BUF",
+      "slot": "K",
+      "points": 9.0,
+      "projected": 9.46,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4426348,
+      "name": "Jayden Daniels",
+      "position": "QB",
+      "proTeam": "WSH",
+      "slot": "BE",
+      "points": 17.78,
+      "projected": 21.68,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 2976212,
+      "name": "Stefon Diggs",
+      "position": "WR",
+      "proTeam": "WSH",
+      "slot": "WR",
+      "points": 9.9,
+      "projected": 9.02,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4243331,
+      "name": "Cade Otton",
+      "position": "TE",
+      "proTeam": "TB",
+      "slot": "BE",
+      "points": 4.2,
+      "projected": 7.49,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16013,
+      "name": "Raiders D/ST",
+      "position": "D/ST",
+      "proTeam": "LV",
+      "slot": "BE",
+      "points": 2.0,
+      "projected": 3.39,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 2576336,
+      "name": "Ameer Abdullah",
+      "position": "RB",
+      "proTeam": "JAX",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0.04,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 4,
+    "players": [
+     {
+      "playerId": 4242335,
+      "name": "Jonathan Taylor",
+      "position": "RB",
+      "proTeam": "IND",
+      "slot": "RB",
+      "points": 7.1,
+      "projected": 18.7,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4870808,
+      "name": "Jeremiyah Love",
+      "position": "RB",
+      "proTeam": "ARI",
+      "slot": "IR",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4685472,
+      "name": "Tetairoa McMillan",
+      "position": "WR",
+      "proTeam": "CAR",
+      "slot": "WR",
+      "points": 31.6,
+      "projected": 12.32,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3916387,
+      "name": "Lamar Jackson",
+      "position": "QB",
+      "proTeam": "BAL",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4567750,
+      "name": "Emeka Egbuka",
+      "position": "WR",
+      "proTeam": "TB",
+      "slot": "BE",
+      "points": 3.1,
+      "projected": 9.96,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 3126486,
+      "name": "Deebo Samuel Sr.",
+      "position": "WR",
+      "proTeam": "SF",
+      "slot": "BE",
+      "points": 7.5,
+      "projected": 12.28,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16026,
+      "name": "Seahawks D/ST",
+      "position": "D/ST",
+      "proTeam": "SEA",
+      "slot": "BE",
+      "points": 6.0,
+      "projected": 9.19,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4567104,
+      "name": "Will Reichard",
+      "position": "K",
+      "proTeam": "MIN",
+      "slot": "K",
+      "points": 7.0,
+      "projected": 10.25,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4373626,
+      "name": "Tyler Allgeier",
+      "position": "RB",
+      "proTeam": "ARI",
+      "slot": "RB/WR",
+      "points": 5.9,
+      "projected": 10.67,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 15818,
+      "name": "Keenan Allen",
+      "position": "WR",
+      "proTeam": "SF",
+      "slot": "WR",
+      "points": 2.3,
+      "projected": 6.16,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4036378,
+      "name": "Jordan Love",
+      "position": "QB",
+      "proTeam": "GB",
+      "slot": "QB",
+      "points": 31.3,
+      "projected": 24.97,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4685512,
+      "name": "Jadarian Price",
+      "position": "RB",
+      "proTeam": "SEA",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4360635,
+      "name": "Chig Okonkwo",
+      "position": "TE",
+      "proTeam": "WSH",
+      "slot": "TE",
+      "points": 1.4,
+      "projected": 7.29,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4837248,
+      "name": "Fernando Mendoza",
+      "position": "QB",
+      "proTeam": "LV",
+      "slot": "BE",
+      "points": 31.96,
+      "projected": 16.69,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16008,
+      "name": "Lions D/ST",
+      "position": "D/ST",
+      "proTeam": "DET",
+      "slot": "D/ST",
+      "points": 19.0,
+      "projected": 5.98,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4887558,
+      "name": "Emanuel Wilson",
+      "position": "RB",
+      "proTeam": "SEA",
+      "slot": "RB",
+      "points": 10.1,
+      "projected": 7.18,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 5,
+    "players": [
+     {
+      "playerId": 4262921,
+      "name": "Justin Jefferson",
+      "position": "WR",
+      "proTeam": "MIN",
+      "slot": "RB/WR",
+      "points": 15.4,
+      "projected": 16.56,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4432665,
+      "name": "Brock Bowers",
+      "position": "TE",
+      "proTeam": "LV",
+      "slot": "TE",
+      "points": 15.5,
+      "projected": 10.97,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4595348,
+      "name": "Malik Nabers",
+      "position": "WR",
+      "proTeam": "NYG",
+      "slot": "WR",
+      "points": 18.4,
+      "projected": 11.12,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4685702,
+      "name": "Quinshon Judkins",
+      "position": "RB",
+      "proTeam": "CLE",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4040715,
+      "name": "Jalen Hurts",
+      "position": "QB",
+      "proTeam": "PHI",
+      "slot": "IR",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4239996,
+      "name": "Travis Etienne Jr.",
+      "position": "RB",
+      "proTeam": "NO",
+      "slot": "RB",
+      "points": 12.9,
+      "projected": 11.48,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4362249,
+      "name": "Jayden Reed",
+      "position": "WR",
+      "proTeam": "GB",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4360569,
+      "name": "Jordan Mason",
+      "position": "RB",
+      "proTeam": "MIN",
+      "slot": "BE",
+      "points": 3.3,
+      "projected": 8.49,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4701936,
+      "name": "Matthew Golden",
+      "position": "WR",
+      "proTeam": "GB",
+      "slot": "WR",
+      "points": 6.4,
+      "projected": 15.44,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4428850,
+      "name": "Dontayvion Wicks",
+      "position": "WR",
+      "proTeam": "PHI",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 2985659,
+      "name": "Wil Lutz",
+      "position": "K",
+      "proTeam": "DEN",
+      "slot": "K",
+      "points": 9.0,
+      "projected": 9.42,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4567156,
+      "name": "Treylon Burks",
+      "position": "WR",
+      "proTeam": "WSH",
+      "slot": "BE",
+      "points": 11.9,
+      "projected": 4.78,
+      "injuryStatus": "DOUBTFUL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16028,
+      "name": "Commanders D/ST",
+      "position": "D/ST",
+      "proTeam": "WSH",
+      "slot": "D/ST",
+      "points": 9.0,
+      "projected": 6.92,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4360698,
+      "name": "Joe Milton III",
+      "position": "QB",
+      "proTeam": "PHI",
+      "slot": "QB",
+      "points": 24.8,
+      "projected": 12.02,
+      "injuryStatus": "DOUBTFUL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4686248,
+      "name": "Nate Boerkircher",
+      "position": "TE",
+      "proTeam": "JAX",
+      "slot": "BE",
+      "points": 0,
+      "projected": 2.08,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4601080,
+      "name": "Raheim Sanders",
+      "position": "RB",
+      "proTeam": "CLE",
+      "slot": "RB",
+      "points": 11.2,
+      "projected": 11.63,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     }
+    ]
+   },
+   {
+    "teamId": 14,
+    "players": [
+     {
+      "playerId": 4426515,
+      "name": "Puka Nacua",
+      "position": "WR",
+      "proTeam": "LAR",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4047646,
+      "name": "A.J. Brown",
+      "position": "WR",
+      "proTeam": "NE",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4430737,
+      "name": "Kyren Williams",
+      "position": "RB",
+      "proTeam": "LAR",
+      "slot": "RB",
+      "points": 12.4,
+      "projected": 12.91,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4047650,
+      "name": "DK Metcalf",
+      "position": "WR",
+      "proTeam": "PIT",
+      "slot": "WR",
+      "points": 9.7,
+      "projected": 9.82,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4038815,
+      "name": "Rico Dowdle",
+      "position": "RB",
+      "proTeam": "PIT",
+      "slot": "RB",
+      "points": 5.3,
+      "projected": 6.82,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4723086,
+      "name": "Colston Loveland",
+      "position": "TE",
+      "proTeam": "CHI",
+      "slot": "BE",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "QUESTIONABLE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 12483,
+      "name": "Matthew Stafford",
+      "position": "QB",
+      "proTeam": "LAR",
+      "slot": "BE",
+      "points": 19.0,
+      "projected": 19.03,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4686361,
+      "name": "Cam Little",
+      "position": "K",
+      "proTeam": "JAX",
+      "slot": "K",
+      "points": 12.0,
+      "projected": 9.75,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 14880,
+      "name": "Kirk Cousins",
+      "position": "QB",
+      "proTeam": "MIN",
+      "slot": "QB",
+      "points": 24.78,
+      "projected": 17.38,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4361411,
+      "name": "Pat Freiermuth",
+      "position": "TE",
+      "proTeam": "PIT",
+      "slot": "TE",
+      "points": 6.9,
+      "projected": 6.21,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4427095,
+      "name": "DeMario Douglas",
+      "position": "WR",
+      "proTeam": "NE",
+      "slot": "RB/WR",
+      "points": 3.5,
+      "projected": 5.81,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": -16004,
+      "name": "Bengals D/ST",
+      "position": "D/ST",
+      "proTeam": "CIN",
+      "slot": "D/ST",
+      "points": -8.0,
+      "projected": 4.85,
+      "injuryStatus": "NORMAL",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4597500,
+      "name": "Adonai Mitchell",
+      "position": "WR",
+      "proTeam": "NYJ",
+      "slot": "WR",
+      "points": 5.9,
+      "projected": 8.76,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 5083754,
+      "name": "Ryan Flournoy",
+      "position": "WR",
+      "proTeam": "DAL",
+      "slot": "BE",
+      "points": 5.7,
+      "projected": 6.02,
+      "injuryStatus": "ACTIVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4360761,
+      "name": "Michael Wilson",
+      "position": "WR",
+      "proTeam": "ARI",
+      "slot": "IR",
+      "points": 0,
+      "projected": 0,
+      "injuryStatus": "INJURY_RESERVE",
+      "acquisitionType": null
+     },
+     {
+      "playerId": 4368003,
+      "name": "Andrei Iosivas",
+      "position": "WR",
+      "proTeam": "CIN",
+      "slot": "BE",
+      "points": 1.7,
+      "projected": 2.53,
       "injuryStatus": "ACTIVE",
       "acquisitionType": null
      }

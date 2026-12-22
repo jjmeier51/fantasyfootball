@@ -1,7 +1,7 @@
 {
  "leagueName": "League of Gangstars",
- "lastSynced": "2026-12-16T05:30:04.719085+00:00",
- "generatedAt": "2026-12-16T05:30:06.444117+00:00",
+ "lastSynced": "2026-12-22T18:39:13.446560+00:00",
+ "generatedAt": "2026-12-22T18:39:15.235151+00:00",
  "seasons": [
   2010,
   2011,
@@ -24,7 +24,7 @@
  "firstSeason": 2010,
  "currentSeason": 2026,
  "currentSeasonComplete": false,
- "currentWeek": 15,
+ "currentWeek": 16,
  "isSample": false,
  "coverage": {
   "2010": "full",
@@ -54,7 +54,7 @@
  ],
  "counts": {
   "owners": 20,
-  "games": 1499,
+  "games": 1504,
   "facts": 154,
   "records": 38
  }

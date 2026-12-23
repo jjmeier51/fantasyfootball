@@ -169,6 +169,7 @@ export function previewCardVersion(): string {
     preview: latestWrapUp?.preview ?? null,
     hi: latestRecap?.superlatives.highScore ?? null,
     awards: a ? [pick(a.playerOfWeek), pick(a.qbOfWeek), pick(a.differenceMaker), pick(a.dud)] : null,
+    bracket: latestRecap?.isPlayoffWeek ? getBracket(latestRecap.week)?.matchups.map((m) => [m.a, m.b, m.decided, m.aWinProb]) ?? null : null,
   });
   return createHash("sha1").update(payload).digest("hex").slice(0, 10);
 }

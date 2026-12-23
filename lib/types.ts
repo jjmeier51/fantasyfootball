@@ -648,6 +648,8 @@ export interface Weekly {
 }
 
 /** Hand-written editorial for a week: the NFL wrap, per-game blurbs and award write-ups. */
+export type FunFactSpot = "top" | "games" | "consolation" | "bracket" | "nextUp" | "awards";
+
 export interface WrapUp {
   year: number;
   week: number;
@@ -658,6 +660,10 @@ export interface WrapUp {
   games: Record<string, string>;
   awards: Partial<Record<"playerOfWeek" | "qbOfWeek" | "dud" | "differenceMaker", string>>;
   predictorNote?: string;
+  /** Playoff weeks: analysis of next round's games, keyed "a|b" like Playoffs.matchups. */
+  nextUp?: Record<string, string>;
+  /** Playoff weeks: fun facts, each shown after the page section named by `at`. */
+  funFacts?: { at: FunFactSpot; title: string; text: string }[];
   /** Optional override for the link-preview card only; the page itself never reads it. */
   preview?: {
     eyebrow?: string;

@@ -1,8 +1,9 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { ImageResponse } from "next/og";
-import { latestRecap, latestWrapUp, meta, ownerName, playoffRoundName, weekly } from "@/lib/data";
+import { getBracket, latestRecap, latestWrapUp, meta, ownerName, playoffRoundName, weekly } from "@/lib/data";
 import type { WeekAward } from "@/lib/types";
+import { isPlayoffTeam } from "@/lib/types";
 
 // Served from a plain route (not the opengraph-image file convention) so the page can link it with
 // a version stamp that changes whenever the card's content does. Link-preview clients such as
@@ -62,6 +63,35 @@ export async function GET() {
       : hi
       ? `High score: ${ownerName(hi.ownerKey)} with ${hi.score.toFixed(2)} · ${recap?.games.length ?? 0} games · ${recap?.superlatives.avgScore?.toFixed(1)} per team`
       : undefined;
+  // Playoff weeks: swap the award cards for this week's playoff results and next week's odds.
+  type Tile = { label: string; color: string; title: string; line: string };
+  const bracket = round && !override?.cards ? getBracket(week) : null;
+  const seedName = (k: string) => {
+    const t = bracket?.seeds.find((x) => x.ownerKey === k);
+    return t ? `(${t.seed}) ${t.name}` : ownerName(k);
+  };
+  const tiles: Tile[] = bracket
+    ? [
+        ...bracket.rounds.flatMap((r) => r.games).filter((g) => g.week === week && g.decided).map((g) => {
+          const topWon = isPlayoffTeam(g.top) && g.top.ownerKey === g.winnerKey;
+          const [w, l] = topWon ? [g.top, g.bottom] : [g.bottom, g.top];
+          const sc = (t: typeof w) => (isPlayoffTeam(t) && t.score !== undefined ? t.score.toFixed(2) : "");
+          return {
+            label: `${round} · Final`, color: "#34d399",
+            title: isPlayoffTeam(w) && isPlayoffTeam(l) ? `${seedName(w.ownerKey)} def. ${seedName(l.ownerKey)}` : "",
+            line: `${sc(w)} – ${sc(l)}`,
+          };
+        }),
+        ...bracket.matchups.filter((m) => m.week === week + 1 && !m.decided).map((m) => {
+          const fav = m.aWinProb >= 50;
+          return {
+            label: `${playoffRoundName(week + 1) ?? "Next round"} · Week ${week + 1}`, color: "#4f86e8",
+            title: `${seedName(m.a)} vs ${seedName(m.b)}`,
+            line: `${ownerName(fav ? m.a : m.b)} ${Math.round(fav ? m.aWinProb : 100 - m.aWinProb)}% to advance · proj. ${m.aProjected.toFixed(1)}–${m.bProjected.toFixed(1)}`,
+          };
+        }),
+      ].slice(0, 4)
+    : [];
   const headline = override?.headline ?? wrap?.headline ?? `Week ${week} is in the books.`;
   const fontSize = headline.length > 90 ? 38 : headline.length > 70 ? 44 : 50;
   return new ImageResponse(
@@ -90,6 +120,17 @@ export async function GET() {
           <div style={{ fontSize, fontWeight: 800, lineHeight: 1.12, letterSpacing: -1.5, color: "#f1f5f9" }}>{headline}</div>
           {sub && <div style={{ fontSize: 26, color: "#b8c2cf", marginTop: 16, fontFamily: "Helvetica, Arial, sans-serif" }}>{sub}</div>}
         </div>
+        {tiles.length > 0 ? (
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 14 }}>
+            {tiles.map((t, i) => (
+              <div key={i} style={{ display: "flex", flexDirection: "column", width: 529, padding: "12px 18px", borderRadius: 18, background: "rgba(16,26,46,0.85)", border: `2px solid ${t.color}55`, fontFamily: "Helvetica, Arial, sans-serif" }}>
+                <div style={{ fontSize: 13, letterSpacing: 2, color: t.color, textTransform: "uppercase" }}>{t.label}</div>
+                <div style={{ fontSize: 24, fontWeight: 700, marginTop: 4, fontFamily: displayFont ? "Display" : "sans-serif", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{t.title}</div>
+                <div style={{ fontSize: 17, color: "#b8c2cf", marginTop: 2 }}>{t.line}</div>
+              </div>
+            ))}
+          </div>
+        ) : (
         <div style={{ display: "flex", flexWrap: "wrap", gap: 14 }}>
           {cards.map((x, i) =>
             x ? (
@@ -116,6 +157,7 @@ export async function GET() {
             ) : null,
           )}
         </div>
+        )}
       </div>
     ),
     { ...size, fonts: displayFont ? [{ name: "Display", data: displayFont, weight: 800, style: "normal" }] : [] },

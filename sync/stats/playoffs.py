@@ -101,16 +101,25 @@ def _seed_profile(season: dict, owner: str, standings: list[dict], playoff_keys:
     }
 
 
-def _h2h(h2h: dict, a: str, b: str, season: dict) -> dict:
+def _h2h(h2h: dict, a: str, b: str, season: dict, through_week: int | None = None) -> dict:
+    """Career series between a and b as of `through_week` (later games this season are backed out)."""
     cell = (h2h or {}).get(a, {}).get(b) or {}
+    wins, losses = cell.get("wins", 0), cell.get("losses", 0)
+    po_wins, po_losses = cell.get("playoffWins", 0), cell.get("playoffLosses", 0)
     this_year = []
     for m in season["matchups"]:
         if m["decided"] and {m["home"]["ownerKey"], m["away"]["ownerKey"]} == {a, b}:
             sa = m["home"]["score"] if m["home"]["ownerKey"] == a else m["away"]["score"]
             sb = m["away"]["score"] if m["home"]["ownerKey"] == a else m["home"]["score"]
+            if through_week is not None and m["week"] > through_week:
+                won, lost = m["winnerKey"] == a, m["winnerKey"] == b
+                if m.get("type") not in ("LOSERS_CONSOLATION_LADDER", "WINNERS_CONSOLATION_LADDER"):
+                    wins, losses = wins - won, losses - lost
+                if m.get("type") in PLAYOFF_TYPES:
+                    po_wins, po_losses = po_wins - won, po_losses - lost
+                continue
             this_year.append({"week": m["week"], "winnerKey": m["winnerKey"], "aScore": sa, "bScore": sb})
-    return {"wins": cell.get("wins", 0), "losses": cell.get("losses", 0), "playoffWins": cell.get("playoffWins", 0),
-            "playoffLosses": cell.get("playoffLosses", 0), "thisSeason": this_year}
+    return {"wins": wins, "losses": losses, "playoffWins": po_wins, "playoffLosses": po_losses, "thisSeason": this_year}
 
 
 def _short(label: str) -> str:
@@ -235,7 +244,7 @@ def build_bracket(season: dict, names: dict, teams: dict, standings: list[dict],
                 a, b = g["top"]["ownerKey"], g["bottom"]["ownerKey"]
                 matchups.append({"week": rd["week"], "round": rd["name"], "a": a, "b": b, "decided": g["decided"],
                                  "aProjected": model[a][0], "bProjected": model[b][0], "aWinProb": round(100 * win_prob(model[a], model[b]), 1),
-                                 "h2h": _h2h(h2h, a, b, season)})
+                                 "h2h": _h2h(h2h, a, b, season, through_week)})
     playoff_keys = set(seeds)
     return {
         "year": season["year"], "teamCount": n, "rounds": out_rounds, "thirdPlace": third,

@@ -12,6 +12,7 @@ import WeekPicker from "./WeekPicker";
 import PlayoffBracket from "./PlayoffBracket";
 import PlayoffOdds from "./PlayoffOdds";
 import PlayoffMatchupCard from "./PlayoffMatchupCard";
+import ChampionshipPreview from "./ChampionshipPreview";
 
 function FunFacts({ wrap, at, className = "mt-6" }: { wrap?: WrapUp; at: FunFactSpot; className?: string }) {
   const facts = wrap?.funFacts?.filter((f) => f.at === at) ?? [];
@@ -47,6 +48,8 @@ export default function WrapUpView({ recap, wrap }: { recap: WeekRecap; wrap?: W
   // Next round's games, with win probabilities, once both teams are known.
   const nextUp = isPO && bracket ? bracket.matchups.filter((m) => m.week === recap.week + 1 && !m.decided) : [];
   const nextRound = nextUp.length ? playoffRoundName(recap.week + 1) : null;
+  // Semifinal week with a written championship preview: the preview leads the page.
+  const finalGame = wrap?.championship && nextUp.length === 1 ? nextUp[0] : null;
   return (
     <div>
       <PageHero
@@ -73,6 +76,10 @@ export default function WrapUpView({ recap, wrap }: { recap: WeekRecap; wrap?: W
           <ArrowRight className="text-gold" />
         </Link>
       )}
+
+      {finalGame && bracket && wrap && <ChampionshipPreview wrap={wrap} bracket={bracket} final={finalGame} />}
+
+      {finalGame && <SectionHeader eyebrow="Quick wrap up" title={`Week ${recap.week}: how we got here`} />}
 
       {wrap && (
         <section className="grid lg:grid-cols-[1.4fr_1fr] gap-6">
@@ -135,7 +142,7 @@ export default function WrapUpView({ recap, wrap }: { recap: WeekRecap; wrap?: W
         </section>
       )}
 
-      {bracket && nextUp.length > 0 && (
+      {bracket && nextUp.length > 0 && !finalGame && (
         <section className="mt-10">
           <SectionHeader eyebrow={`Up next · Week ${recap.week + 1}`} title={`${nextRound ?? "Next round"} preview`} sub="Projected scores blend each team's season average with its last four weeks. Percentages are each team's chance to win the game." />
           <div className="grid lg:grid-cols-2 gap-4">

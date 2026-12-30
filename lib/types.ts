@@ -648,7 +648,17 @@ export interface Weekly {
 }
 
 /** Hand-written editorial for a week: the NFL wrap, per-game blurbs and award write-ups. */
-export type FunFactSpot = "top" | "games" | "consolation" | "bracket" | "nextUp" | "awards";
+export type FunFactSpot = "top" | "championship" | "games" | "consolation" | "bracket" | "nextUp" | "awards";
+
+/** Narrative for a championship-week preview, shown at the top of the semifinal wrap-up. */
+export interface ChampionshipContent {
+  title: string;
+  intro: string[];
+  sides: Record<string, { photo: string; caption: string; heading: string; text: string[] }>;
+  keyPlayers?: Record<string, { name: string; pos: string; team: string; note: string }[]>;
+  trivia?: { q: string; options: string[]; answer: number; explain: string }[];
+  verdict?: string;
+}
 
 export interface WrapUp {
   year: number;
@@ -664,6 +674,8 @@ export interface WrapUp {
   nextUp?: Record<string, string>;
   /** Playoff weeks: fun facts, each shown after the page section named by `at`. */
   funFacts?: { at: FunFactSpot; title: string; text: string }[];
+  /** Semifinal week: a championship preview that leads the page. */
+  championship?: ChampionshipContent;
   /** Optional override for the link-preview card only; the page itself never reads it. */
   preview?: {
     eyebrow?: string;

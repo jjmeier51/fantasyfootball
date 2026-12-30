@@ -33,11 +33,82 @@ async function headshot(src: string | null | undefined): Promise<string | null> 
   }
 }
 
+async function photo(src: string | undefined): Promise<string | null> {
+  if (!src) return null;
+  try {
+    const buf = await readFile(path.join(process.cwd(), "public", src));
+    return `data:image/jpeg;base64,${buf.toString("base64")}`;
+  } catch {
+    return null;
+  }
+}
+
+/** Semifinal week with a championship preview: a face-off card with both finalists' photos. */
+async function championshipCard(displayFont: ArrayBuffer | null): Promise<ImageResponse | null> {
+  const recap = latestRecap, wrap = latestWrapUp;
+  const champ = wrap?.championship;
+  if (!recap || !champ) return null;
+  const bracket = getBracket(recap.week);
+  const fin = bracket?.matchups.find((m) => m.week === recap.week + 1 && !m.decided);
+  if (!bracket || !fin) return null;
+  const seed = (k: string) => bracket.seeds.find((x) => x.ownerKey === k);
+  const a = seed(fin.a), b = seed(fin.b);
+  if (!a || !b) return null;
+  const [pa, pb] = await Promise.all([photo(champ.sides[a.ownerKey]?.photo), photo(champ.sides[b.ownerKey]?.photo)]);
+  const display = displayFont ? "Display" : "sans-serif";
+  const body = "Helvetica, Arial, sans-serif";
+  const headline = wrap?.preview?.headline ?? champ.title;
+  const fontSize = headline.length > 70 ? 36 : headline.length > 45 ? 42 : 50;
+  const side = (s: typeof a, img: string | null, pct: number) => (
+    <div style={{ display: "flex", flexDirection: "column", width: 350, height: 470, borderRadius: 24, overflow: "hidden", border: `4px solid ${pct >= 50 ? "#34d399" : "#4f86e8"}`, position: "relative", background: "#162238" }}>
+      {img && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={img} alt="" width={350} height={470} style={{ width: 350, height: 470, objectFit: "cover", position: "absolute", top: 0, left: 0 }} />
+      )}
+      <div style={{ display: "flex", flexDirection: "column", position: "absolute", left: 0, right: 0, bottom: 0, padding: "60px 18px 14px", background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.85) 70%)" }}>
+        <div style={{ display: "flex", alignItems: "baseline", gap: 10 }}>
+          <div style={{ fontSize: 44, fontWeight: 800, color: "#fff", fontFamily: display }}>{s.name}</div>
+          <div style={{ fontSize: 20, color: "#cbd5e1", fontFamily: body }}>{`(${s.seed} seed)`}</div>
+        </div>
+        <div style={{ fontSize: 26, fontWeight: 700, color: pct >= 50 ? "#34d399" : "#93b4f5", fontFamily: body }}>{`${Math.round(pct)}% to win`}</div>
+      </div>
+    </div>
+  );
+  return new ImageResponse(
+    (
+      <div style={{ width: "100%", height: "100%", display: "flex", flexDirection: "column", padding: "36px 48px 40px", background: "linear-gradient(180deg, #050608 0%, #101a2e 55%, #2b3038 100%)", color: "#f1f5f9", fontFamily: display }}>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 16, fontSize: 21, letterSpacing: 6, color: "#34d399", textTransform: "uppercase" }}>
+            <div style={{ width: 50, height: 30, borderRadius: 25, background: "#162238", border: "2px solid #34d399", transform: "rotate(-30deg)" }} />
+            {`Championship Preview · Week ${fin.week}`}
+          </div>
+          <div style={{ fontSize: 21, color: "#7f8a99", fontFamily: body }}>{meta.leagueName}</div>
+        </div>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginTop: 24 }}>
+          {side(a, pa, fin.aWinProb)}
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", width: 384, padding: "0 16px" }}>
+            <div style={{ fontSize: 64, fontWeight: 800, color: "#34d399", fontFamily: display }}>VS</div>
+            <div style={{ display: "flex", textAlign: "center", fontSize, fontWeight: 800, lineHeight: 1.12, letterSpacing: -1, marginTop: 10, justifyContent: "center" }}>{headline}</div>
+            <div style={{ display: "flex", width: 340, height: 14, borderRadius: 7, overflow: "hidden", background: "#4f86e8", marginTop: 26 }}>
+              <div style={{ display: "flex", width: `${fin.aWinProb}%`, height: 14, background: "#34d399" }} />
+            </div>
+            <div style={{ display: "flex", fontSize: 19, color: "#b8c2cf", marginTop: 12, fontFamily: body }}>{`Projected ${fin.aProjected.toFixed(1)} – ${fin.bProjected.toFixed(1)}`}</div>
+          </div>
+          {side(b, pb, 100 - fin.aWinProb)}
+        </div>
+      </div>
+    ),
+    { ...size, fonts: displayFont ? [{ name: "Display", data: displayFont, weight: 800, style: "normal" }] : [] },
+  );
+}
+
 export async function GET() {
   const recap = latestRecap;
   const wrap = latestWrapUp;
   const week = recap?.week ?? weekly.latestWeek ?? 1;
   const displayFont = await loadFont();
+  const champCard = await championshipCard(displayFont);
+  if (champCard) return champCard;
   type Card = { label: string; color: string; name: string; meta: string; line: string; image?: string | null };
   const awardCard = (label: string, color: string, a: WeekAward | null | undefined): Card | null =>
     a ? { label, color, name: a.name, meta: `${a.position} · ${a.proTeam}`, line: `${a.points.toFixed(1)} pts · started by ${a.ownerName} (${a.teamName})`, image: a.headshot } : null;

@@ -167,6 +167,7 @@ export function previewCardVersion(): string {
     week: latestRecap?.week,
     headline: latestWrapUp?.headline,
     preview: latestWrapUp?.preview ?? null,
+    champ: latestWrapUp?.championship ? [latestWrapUp.championship.title, latestWrapUp.championship.sides] : null,
     hi: latestRecap?.superlatives.highScore ?? null,
     awards: a ? [pick(a.playerOfWeek), pick(a.qbOfWeek), pick(a.differenceMaker), pick(a.dud)] : null,
     bracket: latestRecap?.isPlayoffWeek ? getBracket(latestRecap.week)?.matchups.map((m) => [m.a, m.b, m.decided, m.aWinProb]) ?? null : null,

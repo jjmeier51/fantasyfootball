@@ -189,7 +189,7 @@ export default function ChampionshipPreview({ wrap, bracket, final }: { wrap: Wr
         })}
       </div>
 
-      <div className="mt-10 grid xl:grid-cols-2 gap-4 items-start">
+      <div className={clsx("mt-10 grid gap-4 items-start", c.trivia?.length && "xl:grid-cols-2")}>
         {oa && ob && (
           <FinalSimulator a={{ key: a.ownerKey, name: a.name, mu: oa.projected, sd: oa.spread }} b={{ key: b.ownerKey, name: b.name, mu: ob.projected, sd: ob.spread }} modelProb={final.aWinProb} />
         )}

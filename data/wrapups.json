@@ -1216,7 +1216,7 @@
         ]
       },
       "championship": {
-        "title": "Chase vs. Nate. One of them is about to touch the sky.",
+        "title": "Chase vs. Nate. Somebody's long wait ends Sunday.",
         "intro": [
           "Two weeks ago Chase scored 205.94, the most in league history. A year ago he finished last. On Sunday he plays for his first title since 2010, the league's first season, and the model makes him an 84 percent favorite: his projection of 141.96 is more than 28 points better than Nate's, and he hasn't scored under 100 all year.",
           "Nate has been in this league for 13 seasons and has never played in a championship game. Before this year his best finish was fourth. He finished last twice. He went 3-4 down the stretch and nearly let the season get away, then beat Mike by 64 and Ethan by 20 to get here. He's also the last person to beat Chase in a game that mattered this much: Week 4, when both were 3-0, Nate won 120.48–115.02.",
@@ -1225,21 +1225,28 @@
         "sides": {
           "chase-warren": {
             "photo": "/wrapups/2026/chase.jpg",
-            "caption": "Chase, celebrating the No. 1 seed the only way he knows how.",
-            "heading": "He's been eating all season",
+            "caption": "Chase, celebrating the No. 1 seed. As a Browns fan, he doesn't get many chances.",
+            "heading": "100 points, every single week",
             "text": [
               "Chase has scored at least 100 in all 15 of his games, and 120 or more in 11 of them. He's averaging 135.1 a game, and 152.2 over his last four. The average winning score in a title game since the league went to one-week finals in 2019 is 125.4. Chase's average week beats it by nearly ten.",
-              "His roster is the deepest in the league. Josh Allen threw him 32.14 in the semifinal, Jaxon Smith-Njigba added 22.7, and Garrett Wilson came off the bench for 22.1. He won by 26 with Christian McCaffrey at 7.2. He doesn't need the whole pie, just one more slice."
+              "His roster is the deepest in the league. Josh Allen threw him 32.14 in the semifinal, Jaxon Smith-Njigba added 22.7, and Garrett Wilson came off the bench for 22.1. He won by 26 with Christian McCaffrey at 7.2. And for the first time in a long time, a Cleveland fan is the favorite in a title game."
             ]
           },
           "nate-lee-deison": {
             "photo": "/wrapups/2026/nate.jpg",
-            "caption": "Nate, after being told he's a 16 percent underdog. Can't tell him nothing.",
-            "heading": "Can't tell him nothing",
+            "caption": "Nate, after being told he's a 16 percent underdog.",
+            "heading": "Nobody expected this",
             "text": [
-              "Nate has spent 13 seasons on the outside, and now he's one win from being the champion. He started 6-1, went 3-4 the rest of the way, and came out of it stronger: two playoff wins by a combined 84.34 points.",
+              "Nate spent 13 seasons on the outside. Now he's one win from a title. He started 6-1, went 3-4 the rest of the way, and then won two playoff games by a combined 84.34 points.",
               "He beat Ethan by 20.3 even though Samaje Perine (30.1), C.J. Stroud (18.06) and the Browns defense (17.0) scored 65.16 on his bench. Set the right lineup and he can make up the 28-point projection gap. He's also the one guy in the field who already beat Chase this year."
-            ]
+            ],
+            "quote": {
+              "lines": [
+                "Ain't nobody expect Kanye to end up on top",
+                "They expected that College Dropout to drop and then flop"
+              ],
+              "by": "Kanye West"
+            }
           }
         },
         "keyPlayers": {
@@ -1368,7 +1375,7 @@
             "explain": "Tied 7-7. Sunday's winner takes the series lead, and the trophy."
           }
         ],
-        "verdict": "Chase. He's been the best team in the league since September, and the model gives him an 84 percent chance. But Nate already beat him once with first place on the line. If Nate wins, his celebration playlist starts with Champion."
+        "verdict": "Chase. He's been the best team in the league since September, and the model gives him an 84 percent chance. But Nate already beat him once with first place on the line, and nobody expected him to get this far in the first place."
       },
       "games": {
         "2026-w16-89": "Chase ended the defending champion's season. Josh Allen scored 32.14, threw for 291 yards and three touchdowns, and hit the game-winner on Christmas. Jaxon Smith-Njigba had 22.7 on 121 yards and a score, and Garrett Wilson put up 22.1 out of the flex. That covered for Christian McCaffrey (7.2), Jordan Addison (4.7) and a 4-point day from the kicker, and Lickity Split won by 26.46. Kevin got 25.88 from Dak Prescott and 22.1 from Pat Bryant, but Josh Jacobs (4.6), Luther Burden III (3.7) and Trey McBride (3.2) combined for 11.5, and his bench scored 59.28, including 16.68 from Shedeur Sanders and 15.6 from Rashee Rice. Chase is 3-0 against Kevin this season. Kevin plays Ethan for third, and the league goes another year without a repeat champion.",
@@ -1412,6 +1419,11 @@
         },
         {
           "at": "championship",
+          "title": "A title for Cleveland",
+          "text": "Chase is a Browns fan. Cleveland hasn't won a championship since 1964 and has never played in a Super Bowl. His tight end, Harold Fannin Jr., is a Brown, and the Browns host the Colts Sunday. Chase can bring a title to a Browns fan himself."
+        },
+        {
+          "at": "championship",
           "title": "The Buffalo hedge",
           "text": "Chase's quarterback, Josh Allen, and Nate's running back, James Cook III, are both Bills. A Buffalo touchdown could count for both sides."
         },
@@ -1422,7 +1434,7 @@
         }
       ],
       "preview": {
-        "headline": "One of them is about to touch the sky."
+        "headline": "16 years vs. 13 seasons. Somebody's wait ends Sunday."
       }
     }
   }

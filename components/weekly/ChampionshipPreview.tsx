@@ -162,6 +162,12 @@ export default function ChampionshipPreview({ wrap, bracket, final }: { wrap: Wr
                   <h3 className="font-display text-xl leading-tight">{side.heading}</h3>
                 </div>
               </div>
+              {side.quote && (
+                <blockquote className="mt-4 border-l-2 border-gold pl-4">
+                  <p className="font-display text-lg leading-snug text-text">{side.quote.lines.map((l, i) => <span key={i} className="block">{i === 0 ? "“" : ""}{l}{i === side.quote!.lines.length - 1 ? "”" : ""}</span>)}</p>
+                  <footer className="text-xs text-muted mt-1.5">— {side.quote.by}</footer>
+                </blockquote>
+              )}
               <div className="mt-4 space-y-3 text-sm text-text-2 leading-relaxed">
                 {side.text.map((p, i) => <p key={i}>{p}</p>)}
               </div>

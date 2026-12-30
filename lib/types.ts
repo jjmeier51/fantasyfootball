@@ -654,7 +654,7 @@ export type FunFactSpot = "top" | "championship" | "games" | "consolation" | "br
 export interface ChampionshipContent {
   title: string;
   intro: string[];
-  sides: Record<string, { photo: string; caption: string; heading: string; text: string[] }>;
+  sides: Record<string, { photo: string; caption: string; heading: string; text: string[]; quote?: { lines: string[]; by: string } }>;
   keyPlayers?: Record<string, { name: string; pos: string; team: string; note: string }[]>;
   trivia?: { q: string; options: string[]; answer: number; explain: string }[];
   verdict?: string;

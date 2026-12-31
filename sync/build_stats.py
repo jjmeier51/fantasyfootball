@@ -21,6 +21,7 @@ from stats.rankings import build_goat, build_luck, build_team_seasons
 from stats.records import build_records
 from stats.trades import build_trades
 from stats.weekly import build_weekly
+from stats.wrapped import build_wrapped, wrapped_headshot_rows
 
 
 def build_trophies(seasons: list[dict], owners: list[dict]) -> list[dict]:
@@ -151,7 +152,11 @@ def main(argv=None):
     stored[str(current_season["year"])] = weekly["predictions"]
     pred_path.write_text(json.dumps(stored, separators=(",", ":")))
     award_rows = [a for wk in weekly["weeks"] for a in wk["awards"].values() if a]
-    shot_rows = mvps + top_player_seasons + waiver["byYear"] + waiver["allTime"] + award_rows
+    # Season "Wrapped" stories. Stats are built for everyone; photos only for published owners.
+    wrapped = build_wrapped(current_season, seasons, {o["key"]: o["name"] for o in owners})
+    wrapped["published"] = [k for k in (adjustments.get("wrapped_owners") or []) if k in wrapped["owners"]]
+    wrapped_rows = wrapped_headshot_rows(wrapped, wrapped["published"])
+    shot_rows = mvps + top_player_seasons + waiver["byYear"] + waiver["allTime"] + award_rows + wrapped_rows
     shots = download_headshots(shot_rows, enabled=not args.no_network)
     for row in shot_rows:
         key = headshot_key(row)
@@ -185,6 +190,7 @@ def main(argv=None):
     }
     (DATA_DIR / "records.json").write_text(json.dumps(records_out, separators=(",", ":")))
     (DATA_DIR / "weekly.json").write_text(json.dumps(weekly, separators=(",", ":")))
+    (DATA_DIR / "wrapped.json").write_text(json.dumps(wrapped, separators=(",", ":")))
 
     warnings = []
     for s in seasons:

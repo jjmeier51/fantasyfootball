@@ -36,6 +36,8 @@ interface SoundCtx {
   hydrated: boolean;
   toggle: () => void;
   play: () => void;
+  /** Temporarily silence the theme (a full-screen experience with its own soundtrack) without touching the saved preference. */
+  suspend: (on: boolean) => void;
 }
 const Ctx = createContext<SoundCtx | null>(null);
 
@@ -52,6 +54,7 @@ export default function ThemePlayer({ children }: { children: ReactNode }) {
   const hydrated = useSyncExternalStore(noop, () => true, () => false);
   const [playing, setPlaying] = useState(false);
   const [needsGesture, setNeedsGesture] = useState(false);
+  const [suspended, setSuspended] = useState(false);
 
   const fadeTo = useCallback((target: number, ms = 1800) => {
     const a = audioRef.current;
@@ -61,7 +64,7 @@ export default function ThemePlayer({ children }: { children: ReactNode }) {
     const t0 = performance.now();
     const step = (t: number) => {
       const k = Math.min(1, (t - t0) / ms);
-      a.volume = start + (target - start) * k;
+      a.volume = Math.min(1, Math.max(0, start + (target - start) * k));
       if (k < 1) fadeRef.current = requestAnimationFrame(step);
       else if (target === 0) a.pause();
     };
@@ -85,7 +88,7 @@ export default function ThemePlayer({ children }: { children: ReactNode }) {
 
   // autoplay attempt once hydrated (unless the visitor muted us before)
   useEffect(() => {
-    if (!hydrated || muted) return;
+    if (!hydrated || muted || suspended) return;
     const a = audioRef.current;
     if (!a) return;
     a.volume = 0;
@@ -103,11 +106,11 @@ export default function ThemePlayer({ children }: { children: ReactNode }) {
     return () => {
       cancelled = true;
     };
-  }, [hydrated, muted, fadeTo]);
+  }, [hydrated, muted, suspended, fadeTo]);
 
   // first gesture anywhere unlocks playback when autoplay was refused
   useEffect(() => {
-    if (!needsGesture || muted) return;
+    if (!needsGesture || muted || suspended) return;
     const handler = () => void tryPlay();
     const opts = { once: true, passive: true } as AddEventListenerOptions;
     window.addEventListener("pointerdown", handler, opts);
@@ -118,7 +121,7 @@ export default function ThemePlayer({ children }: { children: ReactNode }) {
       window.removeEventListener("keydown", handler);
       window.removeEventListener("touchstart", handler);
     };
-  }, [needsGesture, muted, tryPlay]);
+  }, [needsGesture, muted, suspended, tryPlay]);
 
   const toggle = useCallback(() => {
     const next = !readMuted();
@@ -132,13 +135,21 @@ export default function ThemePlayer({ children }: { children: ReactNode }) {
     }
   }, [fadeTo, tryPlay]);
 
-  const value: SoundCtx = { muted, playing, needsGesture, hydrated, toggle, play: () => void tryPlay() };
+  const suspend = useCallback((on: boolean) => {
+    setSuspended(on);
+    if (on) {
+      fadeTo(0, 400);
+      setPlaying(false);
+    }
+  }, [fadeTo]);
+
+  const value: SoundCtx = { muted, playing, needsGesture, hydrated, toggle, play: () => void tryPlay(), suspend };
 
   return (
     <Ctx.Provider value={value}>
       {children}
       <audio ref={audioRef} src={TRACK} loop preload="auto" />
-      {hydrated && (
+      {hydrated && !suspended && (
         <div className="fixed bottom-4 right-4 z-50 flex flex-col items-end gap-2">
           {needsGesture && !muted && (
             <button

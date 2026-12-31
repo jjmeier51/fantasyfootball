@@ -7,6 +7,10 @@ goat_overrides:
 
 # Hand-picked weekly awards for the Weekly Wrap Up, by season and week. Keys are
 # playerOfWeek, qbOfWeek, dud or differenceMaker; the value is a starter's name that week.
+# Owners whose season "Wrapped" story is published at /wrapped/<ownerKey>.
+wrapped_owners:
+  - john-meier
+
 award_overrides:
   2026:
     9:
